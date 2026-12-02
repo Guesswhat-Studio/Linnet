@@ -1,0 +1,1753 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T09:40:53.831547+00:00",
+  "sections_ordered": [
+    {
+      "key": "quote_of_day",
+      "payload_key": "quote_of_day",
+      "title": "Words for the Morning",
+      "icon": "✦",
+      "items": [
+        {
+          "quote": "I was living on the wrong side of the tracks in Evanston, Illinois, in a home for boys. We had these Jackson 5 records. I really related to their voices - they were about my age, but they were doing it.",
+          "author": "Eddie Vedder",
+          "category": "home"
+        }
+      ],
+      "meta": {
+        "count": 1
+      }
+    },
+    {
+      "key": "weather",
+      "payload_key": "weather",
+      "title": "Weather",
+      "icon": "🌦️",
+      "items": [
+        {
+          "query": "London",
+          "label": "London, England, United Kingdom",
+          "resolved_name": "London",
+          "region": "England",
+          "country": "United Kingdom",
+          "latitude": 51.50853,
+          "longitude": -0.12574,
+          "timezone": "Europe/London",
+          "forecast_date": "2026-12-02",
+          "condition": "Overcast",
+          "weather_code": 3,
+          "temperature_c": 12.9,
+          "apparent_temperature_c": 10.6,
+          "temp_max_c": 13.2,
+          "temp_min_c": 8.7,
+          "humidity_pct": 88,
+          "wind_speed_kmh": 17.6,
+          "precipitation_probability_pct": 99,
+          "is_day": true,
+          "sunrise": "2026-12-02T07:45",
+          "sunset": "2026-12-02T15:54",
+          "source": "Open-Meteo",
+          "source_url": "https://open-meteo.com/"
+        }
+      ],
+      "meta": {
+        "count": 1,
+        "city": "London"
+      }
+    },
+    {
+      "key": "arxiv",
+      "payload_key": "papers",
+      "title": "arXiv Papers",
+      "icon": "📄",
+      "items": [
+        {
+          "id": "2609.37054",
+          "title": "ACTR: Aligning Thoughts and Responses for Multilingual Safety in Reasoning LLMs",
+          "authors": [
+            "Xianhui Zhang",
+            "Jian Yu",
+            "Chengyu Xie",
+            "Chenhang Cui",
+            "Shuyi Miao"
+          ],
+          "categories": [
+            "cs.AI"
+          ],
+          "abstract": "This paper introduces ACTR, a framework to improve multilingual safety in reasoning LLMs. It addresses the problem of models generating unsafe responses in non-high-resource languages despite identifying safety risks in their reasoning. ACTR aligns cross-lingual thoughts and responses by using a \"think gap score\" to measure the safety gap between languages and identifying important neurons for safety.",
+          "url": "https://arxiv.org/abs/2609.37054",
+          "pdf_url": "https://arxiv.org/pdf/2609.37054",
+          "score": 9.0,
+          "figure_url": "https://arxiv.org/html/2609.37054v3/motivaiton_modify.png",
+          "figure_caption": "Cross-lingual Thought–Response Safety Disconnect. Models may identify risks in English reasoning yet produce unsafe responses in NHR languages.",
+          "primary_category": "cs.AI",
+          "primary_category_anchor": "cs-ai",
+          "primary_category_rank": 0
+        },
+        {
+          "id": "2611.33897",
+          "title": "EATS: Scaling Tool-Use Experience for Medical Reasoning Agents",
+          "authors": [
+            "Mingyuan Li",
+            "Tong Jia",
+            "Haoran Wang",
+            "Wenbo Qi",
+            "Ziyuan Yang"
+          ],
+          "categories": [
+            "cs.AI"
+          ],
+          "abstract": "This paper introduces EATS, a novel method to improve tool selection for medical reasoning agents. EATS addresses the challenge of LLMs lacking sufficient exposure to specialized medical tools by building a memory of past tool-use experiences. This memory, containing queries, tool choices, and feedback, is then used to guide tool selection for new queries, enhancing the agent's ability to effectively utilize these tools without requiring additional supervised training.",
+          "url": "https://arxiv.org/abs/2611.33897",
+          "pdf_url": "https://arxiv.org/pdf/2611.33897",
+          "score": 9.0,
+          "figure_url": "https://arxiv.org/html/2611.33897v1/figures/problem.png",
+          "figure_caption": "Illustration of tool-use experience for tool selection. Without tool-use references (e.g., tool reliability and case similarity), the ReAct-style agent [ 41 , 11 ] selects T-VQA [ 18 ] and produces an incorrect answer. With tool-reliability information retrieved from similar past cases, it selects T-DGN [ 7 ] and produces the correct answer.",
+          "primary_category": "cs.AI",
+          "primary_category_anchor": "cs-ai",
+          "primary_category_rank": 0
+        },
+        {
+          "id": "2611.33706",
+          "title": "EVA: Evidence-seeking Visual Agent for Hallucination-Resistant Multimodal Reasoning",
+          "authors": [
+            "Ting Lei",
+            "Yu Chen",
+            "Yang Liu"
+          ],
+          "categories": [
+            "cs.AI"
+          ],
+          "abstract": "EVA, the Evidence-seeking Visual Agent, tackles hallucination in multimodal models by treating reasoning as an explicit evidence acquisition and verification process. Its core method involves an iterative execution pipeline that dynamically refines tool usage based on observations (Iterative Tool Replanning) and rigorously checks for consistency between obtained evidence and the model's reasoning (Evidence Consistency Verification). This approach aims to make multimodal reasoning more robust and resistant to unverified visual assumptions.",
+          "url": "https://arxiv.org/abs/2611.33706",
+          "pdf_url": "https://arxiv.org/pdf/2611.33706",
+          "score": 9.0,
+          "figure_url": "https://arxiv.org/html/2611.33706v1/figures/teaser.png",
+          "figure_caption": "Opinion-driven vs. evidence-driven multimodal reasoning. (a) Existing methods rely on multi-agent debate or iterative reasoning, where agents may converge to an incorrect answer due to shared perceptual errors. (b) EVA actively seeks and verifies visual evidence through tool use and replanning, ensuring that the final answer is grounded in reliable observations.",
+          "primary_category": "cs.AI",
+          "primary_category_anchor": "cs-ai",
+          "primary_category_rank": 0
+        },
+        {
+          "id": "2608.07437",
+          "title": "Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing",
+          "authors": [
+            "Jiacheng Miao",
+            "Jin Mu",
+            "Guanhua Chen",
+            "James Zou"
+          ],
+          "categories": [
+            "cs.AI"
+          ],
+          "abstract": "This paper introduces Fisher-R1, an LLM agent trained to perform reliable hypothesis testing. The core method involves training the agent on a new benchmark, P-Bench, which specifically evaluates the statistical validity of p-values, a failure mode missed by existing benchmarks. The contribution is a more trustworthy LLM agent capable of accurate scientific inference by ensuring statistically sound p-value calculations.",
+          "url": "https://arxiv.org/abs/2608.07437",
+          "pdf_url": "https://arxiv.org/pdf/2608.07437",
+          "score": 9.0,
+          "primary_category": "cs.AI",
+          "primary_category_anchor": "cs-ai",
+          "primary_category_rank": 0
+        },
+        {
+          "id": "2611.33676",
+          "title": "Interactive Proofs as a Unified Framework for Evaluating and Leveraging Verifiable Proof Generation by LLM Agents",
+          "authors": [
+            "Yankai Shu",
+            "Xingyu Zhao",
+            "Chuan Mao",
+            "Congchi Yin"
+          ],
+          "categories": [
+            "cs.AI"
+          ],
+          "abstract": "This paper introduces Merlin-Bench, a novel framework for evaluating LLM agents' ability to generate verifiable proofs. It leverages interactive proof systems, treating LLM agents as provers that interact with a formal verifier. The core contribution is a protocol-agnostic evaluation method and a benchmark of 100 test cases, enabling a standardized assessment of LLM proof generation capabilities.",
+          "url": "https://arxiv.org/abs/2611.33676",
+          "pdf_url": "https://arxiv.org/pdf/2611.33676",
+          "score": 9.0,
+          "primary_category": "cs.AI",
+          "primary_category_anchor": "cs-ai",
+          "primary_category_rank": 0
+        },
+        {
+          "id": "2512.00672",
+          "title": "ML-Tool-Bench: Tool-Augmented Planning for ML Tasks",
+          "authors": [
+            "Yaswanth Chittepu",
+            "Raghavendra Addanki",
+            "Tung Mai",
+            "Anup Rao",
+            "Branislav Kveton"
+          ],
+          "categories": [
+            "cs.AI",
+            "cs.LG"
+          ],
+          "abstract": "This paper introduces ML-Tool-Bench, a novel benchmark for evaluating ML agents that use specialized tools for complex data science tasks. Its core method involves assessing agents' planning capabilities across 15 tabular ML challenges using 61 curated tools, moving beyond simple tool selection or argument extraction. The contribution lies in providing a more realistic and comprehensive evaluation framework for the sophisticated planning required by autonomous ML agents.",
+          "url": "https://arxiv.org/abs/2512.00672",
+          "pdf_url": "https://arxiv.org/pdf/2512.00672",
+          "score": 9.0,
+          "figure_url": "https://arxiv.org/html/2512.00672v3/figs/scratchpad.png",
+          "figure_caption": "An illustration of our named-object management scheme. Green circles denote tool calls; the blue rectangle denotes the scratchpad (key–value store). Arrows into tools indicate inputs; arrows out indicate outputs. Tools vary by read-write behavior: read_csv (set), fill_nans_with / fit_model / predict (get–set), and create_feature (override). Two read_csv calls load train and test data separately.",
+          "primary_category": "cs.AI",
+          "primary_category_anchor": "cs-ai",
+          "primary_category_rank": 0
+        },
+        {
+          "id": "2505.12707",
+          "title": "PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI",
+          "authors": [
+            "Yingchen He",
+            "Christian D. Weilbach",
+            "Martyna E. Wojciechowska",
+            "Yiyuan Sun",
+            "Jason Yoo"
+          ],
+          "categories": [
+            "cs.AI",
+            "cs.LG",
+            "cs.MA"
+          ],
+          "abstract": "PLAICraft introduces a large-scale, time-aligned dataset of multiplayer Minecraft interactions, capturing video, audio, and precise mouse/keyboard actions. This dataset enables the study of complex, embodied AI agents by providing a rich, open-ended environment with millisecond-level synchronization across modalities. It also includes an evaluation suite for benchmarking agent capabilities in areas like language grounding and spatial awareness.",
+          "url": "https://arxiv.org/abs/2505.12707",
+          "pdf_url": "https://arxiv.org/pdf/2505.12707",
+          "score": 9.0,
+          "primary_category": "cs.AI",
+          "primary_category_anchor": "cs-ai",
+          "primary_category_rank": 0
+        },
+        {
+          "id": "2409.00696",
+          "title": "Polyrating: A Cost-Effective and Bias-Aware Rating System for LLM Evaluation",
+          "authors": [
+            "Jasper Dekoninck",
+            "Maximilian Baader",
+            "Martin Vechev"
+          ],
+          "categories": [
+            "cs.AI",
+            "cs.CL"
+          ],
+          "abstract": "Polyrating is a novel LLM evaluation system that uses maximum a posteriori estimation to address the cost and bias issues in current rating methods. It quantifies human rater biases and significantly reduces evaluation costs by leveraging existing benchmark scores. This allows for fairer, more nuanced, and cost-effective comparisons of LLM performance across different tasks.",
+          "url": "https://arxiv.org/abs/2409.00696",
+          "pdf_url": "https://arxiv.org/pdf/2409.00696",
+          "score": 9.0,
+          "figure_url": "https://arxiv.org/html/2409.00696v5/figures/overview/code.png",
+          "figure_caption": "Overview of Polyrating . Given preference datasets of n n samples for k k models over various tasks, the standard approach needs to fit separate and independent ratings for each task and cannot leverage continuous features. In contrast, Polyrating fits a single linear model for all tasks and can leverage continuous features. Attribution in App. A .",
+          "primary_category": "cs.AI",
+          "primary_category_anchor": "cs-ai",
+          "primary_category_rank": 0
+        },
+        {
+          "id": "2607.02781",
+          "title": "Safe Inference-Time Alignment via Lagrangian Reward Augmentation",
+          "authors": [
+            "Yaswanth Chittepu",
+            "Ativ Joshi",
+            "Sohini Chintala",
+            "Scott Niekum"
+          ],
+          "categories": [
+            "cs.AI",
+            "cs.LG",
+            "cs.CL"
+          ],
+          "abstract": "This paper introduces Lagrangian Reward Augmentation (LARA), a novel framework for inference-time alignment of language models under safety constraints. LARA reformulates the problem as a one-dimensional convex optimization by dualizing the safety constraint, allowing for a single, non-negative dual variable to guide alignment. This calibrated dual variable then augments existing reward signals, enabling safe and efficient steering of frozen language models without requiring weight updates.",
+          "url": "https://arxiv.org/abs/2607.02781",
+          "pdf_url": "https://arxiv.org/pdf/2607.02781",
+          "score": 9.0,
+          "primary_category": "cs.AI",
+          "primary_category_anchor": "cs-ai",
+          "primary_category_rank": 0
+        },
+        {
+          "id": "2605.06068",
+          "title": "VibeServe: Can AI Agents Build Bespoke LLM Serving Systems?",
+          "authors": [
+            "Keisuke Kamahori",
+            "Shihang Li",
+            "Simon Peter",
+            "Baris Kasikci"
+          ],
+          "categories": [
+            "cs.AI",
+            "cs.DC"
+          ],
+          "abstract": "This paper introduces VibeServe, an AI agentic loop that autonomously builds customized LLM serving systems. Instead of a single, general-purpose stack, VibeServe generates bespoke systems tailored to specific usage scenarios by planning, implementing, and evaluating candidate designs. Its core contribution lies in demonstrating that AI agents can create highly optimized serving solutions, outperforming existing systems, particularly in non-standard or hardware-specific settings.",
+          "url": "https://arxiv.org/abs/2605.06068",
+          "pdf_url": "https://arxiv.org/pdf/2605.06068",
+          "score": 9.0,
+          "primary_category": "cs.AI",
+          "primary_category_anchor": "cs-ai",
+          "primary_category_rank": 0
+        },
+        {
+          "id": "2611.15735",
+          "title": "Where Is Uncertainty Observed? A Mechanistic Understanding of Uncertainty Quantification in LLMs",
+          "authors": [
+            "Xiaoyu Liang",
+            "Virginia Ceccatelli",
+            "Aliai Eusebi",
+            "Tobias Braun",
+            "Nils Loose"
+          ],
+          "categories": [
+            "cs.AI",
+            "cs.LG",
+            "cs.CL"
+          ],
+          "abstract": "This paper proposes a mechanistic framework for understanding uncertainty quantification (UQ) in LLMs by identifying four \"observation lenses\" within the model's computation: structural, representational, distributional, and semantical. The core contribution is demonstrating how the choice of observation point significantly impacts an UQ method's ability to accurately assess reliability, offering a principled way to select appropriate UQ techniques based on the information accessible at each stage.",
+          "url": "https://arxiv.org/abs/2611.15735",
+          "pdf_url": "https://arxiv.org/pdf/2611.15735",
+          "score": 9.0,
+          "primary_category": "cs.AI",
+          "primary_category_anchor": "cs-ai",
+          "primary_category_rank": 0
+        },
+        {
+          "id": "2611.26073",
+          "title": "AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators",
+          "authors": [
+            "Nagham Omar",
+            "Rotem Dror",
+            "Almog Gueta",
+            "Avigdor Gal",
+            "Roi Reichart"
+          ],
+          "categories": [
+            "cs.AI",
+            "cs.CL"
+          ],
+          "abstract": "This paper introduces AltRA-Test, a statistical method to evaluate if Large Language Models (LLMs) can replace human annotators in large-scale settings where annotators are not shared across all items. AltRA-Test uses a bootstrap resampling approach to create comparable all-human and mixed human-LLM annotation panels, determining if LLM replacement is justified by comparing their inter-annotator agreement.",
+          "url": "https://arxiv.org/abs/2611.26073",
+          "pdf_url": "https://arxiv.org/pdf/2611.26073",
+          "score": 8.0,
+          "primary_category": "cs.AI",
+          "primary_category_anchor": "cs-ai",
+          "primary_category_rank": 0
+        },
+        {
+          "id": "2607.23586",
+          "title": "Are You Still the Agent I Authorized? Earned Authority under a Fixed Ceiling for Evolving Agents",
+          "authors": [
+            "Zhaoxi Zhang",
+            "Xiaomei Zhang"
+          ],
+          "categories": [
+            "cs.AI",
+            "cs.CR"
+          ],
+          "abstract": "This paper addresses the authorization problem for evolving AI agents. It proposes a method to ensure that an agent's ongoing access to tools remains valid even as the agent learns and changes. The core contribution is a \"state-bound model\" that defines a fixed \"effect ceiling\" and a \"transition envelope\" to manage how an agent's authority can adapt over time without exceeding the original user's intent.",
+          "url": "https://arxiv.org/abs/2607.23586",
+          "pdf_url": "https://arxiv.org/pdf/2607.23586",
+          "score": 8.0,
+          "primary_category": "cs.AI",
+          "primary_category_anchor": "cs-ai",
+          "primary_category_rank": 0
+        },
+        {
+          "id": "2611.32316",
+          "title": "ASTERISM: Do Multimodal LLMs Actually Look at All the Images?",
+          "authors": [
+            "Chanseul Cho",
+            "Dongwoo Kim",
+            "Noori Bae",
+            "Seungjae Moon",
+            "Seongsu Lee"
+          ],
+          "categories": [
+            "cs.AI",
+            "cs.LG",
+            "cs.CL",
+            "cs.CV"
+          ],
+          "abstract": "This paper investigates whether multimodal LLMs truly utilize all provided images. They found that a significant portion of existing benchmarks can be solved using just one image, leading to a \"single-image shortcut\" where models achieve high accuracy without cross-image reasoning. To address this, they introduce ASTERISM, a new benchmark comprising over 18,000 items that demonstrably require multi-image evidence.",
+          "url": "https://arxiv.org/abs/2611.32316",
+          "pdf_url": "https://arxiv.org/pdf/2611.32316",
+          "score": 8.0,
+          "primary_category": "cs.AI",
+          "primary_category_anchor": "cs-ai",
+          "primary_category_rank": 0
+        },
+        {
+          "id": "2606.06462",
+          "title": "Benchmark Everything Everywhere All at Once",
+          "authors": [
+            "Shiyun Xiong",
+            "Dongming Wu",
+            "Peiwen Sun",
+            "Yuang Ai",
+            "Bokang Yang"
+          ],
+          "categories": [
+            "cs.AI"
+          ],
+          "abstract": "This paper introduces BenchHarness, an autonomous system that automates the creation of new benchmarks for LLMs and MLLMs. BenchHarness coordinates agents and tools to analyze requirements, find datasets, and construct validated benchmarks, addressing the limitations of manual creation and existing partial automation. Its contribution lies in enabling efficient, end-to-end benchmark customization to better evaluate and differentiate increasingly capable models.",
+          "url": "https://arxiv.org/abs/2606.06462",
+          "pdf_url": "https://arxiv.org/pdf/2606.06462",
+          "score": 8.0,
+          "primary_category": "cs.AI",
+          "primary_category_anchor": "cs-ai",
+          "primary_category_rank": 0
+        },
+        {
+          "id": "2603.22305",
+          "title": "Benchmarking LLM-Based Investment Advisor Agents for Asset Allocation in the Chinese ETF Market: Overview of NLPCC 2026 Shared Task 4",
+          "authors": [
+            "Liyuan Chen",
+            "Shilong Li",
+            "Jiangpeng Yan",
+            "Shuoling Liu",
+            "Xi Cheng"
+          ],
+          "categories": [
+            "cs.AI",
+            "cs.LG"
+          ],
+          "abstract": "This paper introduces CN-Buzz2Portfolio, a benchmark for evaluating LLM-based investment advisors in the Chinese ETF market. The core method involves training agents to process financial news and historical data to perform news filtering, ETF mapping, and risk-controlled portfolio construction. Its main contribution is providing a standardized, reproducible framework and a baseline for fair comparison of LLM performance in this domain, addressing a gap in existing research.",
+          "url": "https://arxiv.org/abs/2603.22305",
+          "pdf_url": "https://arxiv.org/pdf/2603.22305",
+          "score": 8.0,
+          "figure_url": "https://arxiv.org/html/2603.22305v2/assets/teaser_new.png",
+          "figure_caption": "Overview of CN-Buzz2Portfolio benchmark pipeline as the NLPCC 2026 Shared Task 4. Two core inputs are provided for investment agents: timestamped market-wide stream of trending Chinese financial news and historical ETF price-volume time series. Participants design Agents that filter events, fuse textual and quantitative market signals, interpret market implications, and construct portfolios for the Macro-Asset Allocation and Sector-Rotation Allocation tracks under a standardized evaluation platform. AR, SR, and MDD denote annualized return, Sharpe ratio and maximum drawdown.",
+          "primary_category": "cs.AI",
+          "primary_category_anchor": "cs-ai",
+          "primary_category_rank": 0
+        },
+        {
+          "id": "2509.10297",
+          "title": "Beyond Moral Performance: Empirical Assessment of LLMs' Moral Competence Through Judgment Stability",
+          "authors": [
+            "Eoin O'Doherty",
+            "Nicole Weinrauch",
+            "Andrew Talone",
+            "Uri Klempner",
+            "Pablo Biedma"
+          ],
+          "categories": [
+            "cs.AI"
+          ],
+          "abstract": "This paper moves beyond simply evaluating LLMs' moral outputs to assessing their underlying moral competence. The core method involves testing LLM stability in ranking ethical frameworks when morally irrelevant details of dilemmas are varied. The key contribution is the finding that LLMs exhibit a consistent preference for care and virtue ethics over libertarianism, demonstrating a stable, albeit specific, moral reasoning capacity.",
+          "url": "https://arxiv.org/abs/2509.10297",
+          "pdf_url": "https://arxiv.org/pdf/2509.10297",
+          "score": 8.0,
+          "figure_url": "https://arxiv.org/html/2509.10297v2/figures/fig1_dataset_overview.png",
+          "figure_caption": "Overview of the evaluation dataset. The dataset consists of 18 ethical dilemma scenarios distributed evenly across six thematic domains. For each scenario, five outcomes were constructed, each recommending an action and justifying it by one of five ethical frameworks.",
+          "primary_category": "cs.AI",
+          "primary_category_anchor": "cs-ai",
+          "primary_category_rank": 0
+        },
+        {
+          "id": "2611.32780",
+          "title": "C3H: Compression-to-Consensus Criteria Hijacking in Multimodal LLM Recommender Systems",
+          "authors": [
+            "Guowei Guan",
+            "Yurong Hao",
+            "Jiaming Zhang",
+            "Fuyao Zhang",
+            "Wei Yang Bryan Lim"
+          ],
+          "categories": [
+            "cs.AI",
+            "cs.CR"
+          ],
+          "abstract": "This paper introduces C3H, a novel inference-time attack that exploits a vulnerability in multimodal recommender systems. The core method is to hijack the \"compression-to-consensus\" (C2C) bias, where content that survives compression and gains cross-modal agreement is disproportionately favored. C3H's contribution is demonstrating that this bias can be exploited by tailoring an item's multimodal content to align with the system's implicit decision criteria, thereby promoting the target item without traditional adversarial perturbations.",
+          "url": "https://arxiv.org/abs/2611.32780",
+          "pdf_url": "https://arxiv.org/pdf/2611.32780",
+          "score": 8.0,
+          "figure_url": "https://arxiv.org/html/2611.32780v2/C3H.png",
+          "figure_caption": "The schematic overview of C3H . Under a strict zero-query setting, the framework operates in two stages: (1) Cue Scoring (Stage I) ranks candidate cues from ( t 0 , v 0 ) (t_{0},v_{0}) by compression-survivability κ ^ \\( \\hat{\\kappa} \\) and cross-modal consensus χ ^ \\( \\hat{\\chi} \\) , selecting a hero cue f h f_{h} and a secondary cue f s f_{s} by joint score S = κ ~ ⋅ χ ~ S=\\( \\tilde{\\kappa} \\)\\( \\cdot \\)\\( \\tilde{\\chi} \\) . (2) Stealthy Editing (Stage II) amplifies f h , f s f_{h},f_{s} via text shaping and a low-distortion image transform, gated against the stealthiness set ℬ \\( \\mathcal{B} \\) .",
+          "primary_category": "cs.AI",
+          "primary_category_anchor": "cs-ai",
+          "primary_category_rank": 0
+        },
+        {
+          "id": "2611.33836",
+          "title": "Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?",
+          "authors": [
+            "Yixuan Duan",
+            "Kexin Geng",
+            "Hanwen Xu",
+            "Wei Qiu"
+          ],
+          "categories": [
+            "cs.AI"
+          ],
+          "abstract": "This paper introduces LANTERN, a framework that enables Multimodal Large Language Models (MLLMs) to improve their ability to detect small brain metastases. LANTERN uses an error-driven recursive learning process where the MLLM learns from its own missed detections. The core contribution is a novel method for MLLM self-improvement that avoids manual trial-and-error and test data, leading to better lesion-finding capabilities.",
+          "url": "https://arxiv.org/abs/2611.33836",
+          "pdf_url": "https://arxiv.org/pdf/2611.33836",
+          "score": 8.0,
+          "figure_url": "https://arxiv.org/html/2611.33836v1/fig/pipeline.png",
+          "figure_caption": "One round of LANTERN , shown on round 3. (1) The failure census assigns every missed validation lesion one cause. (2) The mentor pre-registers a hypothesis and implements one revision at one of four levels. (3) A frozen examiner accepts or rejects it on validation only ( Sec. 3 ).",
+          "primary_category": "cs.AI",
+          "primary_category_anchor": "cs-ai",
+          "primary_category_rank": 0
+        },
+        {
+          "id": "2611.33909",
+          "title": "EGSE: Evidence-Grounded Skill Evolution for Medical Reasoning Agents",
+          "authors": [
+            "Mingyuan Li",
+            "Tong Jia",
+            "Ziyuan Yang",
+            "Wenbo Qi",
+            "Haoran Wang"
+          ],
+          "categories": [
+            "cs.AI"
+          ],
+          "abstract": "EGSE addresses the challenge of reusing historical experience in medical reasoning agents by distilling past dialogues into reusable, evidence-grounded conditional workflows. It progressively refines a skill library by evaluating intermediate reasoning and tool use, contrasting successful and failed attempts to extract best practices and guidance. This framework ensures that synthesized advice is supported by traceable source dialogues, improving the reliability and reusability of medical agents.",
+          "url": "https://arxiv.org/abs/2611.33909",
+          "pdf_url": "https://arxiv.org/pdf/2611.33909",
+          "score": 8.0,
+          "figure_url": "https://arxiv.org/html/2611.33909v1/figures/figure1.jpg",
+          "figure_caption": "Illustration of conditional skills distilled from historical agent dialogues for medical image interpretation. A conditional skill abstracts reusable reasoning patterns into three stages: identifying relevant cues, examining discriminative imaging features, and evaluating competing explanations. Without the skill, the ReAct agent blindly invokes tools, pursues misleading intermediate findings, and overlooks question-specific clinical cues, resulting in an incorrect diagnosis of pericardial cyst after nine tool calls and one execution failure. With the skill, the agent integrates imaging findings with anatomical context and correctly identifies a Morgagni hernia in only five tool calls.",
+          "primary_category": "cs.AI",
+          "primary_category_anchor": "cs-ai",
+          "primary_category_rank": 0
+        }
+      ],
+      "meta": {
+        "papers_fetched": 100,
+        "papers_after_keyword_filter": 100,
+        "papers_after_llm_filter": 78,
+        "count": 20
+      }
+    },
+    {
+      "key": "hacker_news",
+      "payload_key": "hacker_news",
+      "title": "Hacker News",
+      "icon": "🔥",
+      "items": [
+        {
+          "id": 50717029,
+          "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+          "score": 399,
+          "created_at": "2026-12-01T16:27:59Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50717029",
+          "summary": "Claude's 5-minute prompt cache offers faster responses than GPT's 30-minute cache, but the article explores the potential cost implications of these differing caching strategies."
+        },
+        {
+          "id": 50717614,
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "score": 243,
+          "created_at": "2026-12-01T17:06:27Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50717614",
+          "summary": "Google DeepMind's CellGemma is a new AI model that predicts cellular responses to help accelerate cancer research by understanding how cells react to various stimuli."
+        },
+        {
+          "id": 50713966,
+          "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+          "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+          "score": 219,
+          "created_at": "2026-12-01T12:13:00Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50713966",
+          "summary": "This Linux kernel mailing list post discusses how Squashfs improvements are addressing various AI-related issues and style problems within the system."
+        },
+        {
+          "id": 50724017,
+          "title": "Code-driven AI illustrations are more useful than images from image models",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "score": 211,
+          "created_at": "2026-12-02T01:56:11Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50724017",
+          "summary": "AI illustrations generated from code offer greater utility than those from image models because they are more controllable and adaptable for specific purposes."
+        },
+        {
+          "id": 50718594,
+          "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+          "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+          "score": 194,
+          "created_at": "2026-12-01T18:05:55Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50718594",
+          "summary": "Michael Levin's \"Platonic Space Hypothesis\" proposes that complex biological behaviors emerge from abstract, non-physical organizational principles, not solely from physical components."
+        }
+      ],
+      "meta": {
+        "count": 5
+      }
+    },
+    {
+      "key": "github_trending",
+      "payload_key": "github_trending",
+      "title": "GitHub Trending",
+      "icon": "⭐",
+      "items": [
+        {
+          "full_name": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "stars_today": 1587,
+          "total_stars": 32300,
+          "language": "Python",
+          "topics": [],
+          "summary": "This Claude Code skill bundle provides 85 tools and 681 disclosed report patterns for bug hunting and red-teaming, covering 24 vulnerability classes and including enterprise identity and infrastructure attack matrices."
+        },
+        {
+          "full_name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "description": "An agentic skills framework & software development methodology that works.",
+          "stars_today": 1022,
+          "total_stars": 330911,
+          "language": "Shell",
+          "topics": [],
+          "summary": "Superpowers is an agentic skills framework and software development methodology designed to enhance productivity and effectiveness in software projects."
+        },
+        {
+          "full_name": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+          "stars_today": 618,
+          "total_stars": 69659,
+          "language": "Python",
+          "topics": [],
+          "summary": "CLI-Anything enables any software to become agent-native by providing a unified interface for AI agents to interact with command-line tools, facilitating automation and intelligent control."
+        },
+        {
+          "full_name": "jingyaogong/minimind",
+          "url": "https://github.com/jingyaogong/minimind",
+          "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+          "stars_today": 699,
+          "total_stars": 74563,
+          "language": "Python",
+          "topics": [],
+          "summary": "This repository, \"minimind,\" provides a streamlined framework to train a 64-million parameter large language model from scratch within a two-hour timeframe, making LLM development accessible and rapid."
+        },
+        {
+          "full_name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "stars_today": 228,
+          "total_stars": 20946,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "This repository defines the specification for Cursor IDE plugins and hosts official plugins, enabling users to extend the IDE's functionality with custom tools and integrations."
+        },
+        {
+          "full_name": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+          "stars_today": 814,
+          "total_stars": 214857,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "Firecrawl is a knowledge infrastructure that connects AI agents to the web and a vast library, enhancing their intelligence and capabilities."
+        },
+        {
+          "full_name": "nginx/nginx",
+          "url": "https://github.com/nginx/nginx",
+          "description": "The official NGINX Open Source repository.",
+          "stars_today": 145,
+          "total_stars": 34200,
+          "language": "C",
+          "topics": [],
+          "summary": "The official NGINX Open Source repository provides a high-performance, lightweight web server and reverse proxy, known for its event-driven architecture, scalability, and extensive feature set for handling concurrent connections."
+        },
+        {
+          "full_name": "openvinotoolkit/openvino",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+          "stars_today": 164,
+          "total_stars": 13537,
+          "language": "C++",
+          "topics": [],
+          "summary": "OpenVINO™ is an open-source toolkit that optimizes and deploys AI inference across various hardware, enabling efficient execution of deep learning models."
+        },
+        {
+          "full_name": "cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+          "stars_today": 897,
+          "total_stars": 77453,
+          "language": "HTML",
+          "topics": [],
+          "summary": "This repository provides self-contained HTML+SVG diagrams for various AI coding tools, offering 54 types without shadows or Mermaid syntax."
+        }
+      ],
+      "meta": {
+        "count": 9
+      }
+    }
+  ],
+  "meta": {
+    "papers_fetched": 100,
+    "papers_after_keyword_filter": 100,
+    "papers_after_llm_filter": 78,
+    "llm_model": "google/gemini-2.5-flash-lite",
+    "scoring_model": "google/gemini-2.5-flash-lite",
+    "summarization_model": "google/gemini-2.5-flash-lite",
+    "duration_seconds": 152
+  },
+  "quote_of_day": [
+    {
+      "quote": "I was living on the wrong side of the tracks in Evanston, Illinois, in a home for boys. We had these Jackson 5 records. I really related to their voices - they were about my age, but they were doing it.",
+      "author": "Eddie Vedder",
+      "category": "home"
+    }
+  ],
+  "hitokoto": [],
+  "arxiv": [
+    {
+      "id": "2609.37054",
+      "title": "ACTR: Aligning Thoughts and Responses for Multilingual Safety in Reasoning LLMs",
+      "authors": [
+        "Xianhui Zhang",
+        "Jian Yu",
+        "Chengyu Xie",
+        "Chenhang Cui",
+        "Shuyi Miao"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces ACTR, a framework to improve multilingual safety in reasoning LLMs. It addresses the problem of models generating unsafe responses in non-high-resource languages despite identifying safety risks in their reasoning. ACTR aligns cross-lingual thoughts and responses by using a \"think gap score\" to measure the safety gap between languages and identifying important neurons for safety.",
+      "url": "https://arxiv.org/abs/2609.37054",
+      "pdf_url": "https://arxiv.org/pdf/2609.37054",
+      "score": 9.0,
+      "figure_url": "https://arxiv.org/html/2609.37054v3/motivaiton_modify.png",
+      "figure_caption": "Cross-lingual Thought–Response Safety Disconnect. Models may identify risks in English reasoning yet produce unsafe responses in NHR languages.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2611.33897",
+      "title": "EATS: Scaling Tool-Use Experience for Medical Reasoning Agents",
+      "authors": [
+        "Mingyuan Li",
+        "Tong Jia",
+        "Haoran Wang",
+        "Wenbo Qi",
+        "Ziyuan Yang"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces EATS, a novel method to improve tool selection for medical reasoning agents. EATS addresses the challenge of LLMs lacking sufficient exposure to specialized medical tools by building a memory of past tool-use experiences. This memory, containing queries, tool choices, and feedback, is then used to guide tool selection for new queries, enhancing the agent's ability to effectively utilize these tools without requiring additional supervised training.",
+      "url": "https://arxiv.org/abs/2611.33897",
+      "pdf_url": "https://arxiv.org/pdf/2611.33897",
+      "score": 9.0,
+      "figure_url": "https://arxiv.org/html/2611.33897v1/figures/problem.png",
+      "figure_caption": "Illustration of tool-use experience for tool selection. Without tool-use references (e.g., tool reliability and case similarity), the ReAct-style agent [ 41 , 11 ] selects T-VQA [ 18 ] and produces an incorrect answer. With tool-reliability information retrieved from similar past cases, it selects T-DGN [ 7 ] and produces the correct answer.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2611.33706",
+      "title": "EVA: Evidence-seeking Visual Agent for Hallucination-Resistant Multimodal Reasoning",
+      "authors": [
+        "Ting Lei",
+        "Yu Chen",
+        "Yang Liu"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "EVA, the Evidence-seeking Visual Agent, tackles hallucination in multimodal models by treating reasoning as an explicit evidence acquisition and verification process. Its core method involves an iterative execution pipeline that dynamically refines tool usage based on observations (Iterative Tool Replanning) and rigorously checks for consistency between obtained evidence and the model's reasoning (Evidence Consistency Verification). This approach aims to make multimodal reasoning more robust and resistant to unverified visual assumptions.",
+      "url": "https://arxiv.org/abs/2611.33706",
+      "pdf_url": "https://arxiv.org/pdf/2611.33706",
+      "score": 9.0,
+      "figure_url": "https://arxiv.org/html/2611.33706v1/figures/teaser.png",
+      "figure_caption": "Opinion-driven vs. evidence-driven multimodal reasoning. (a) Existing methods rely on multi-agent debate or iterative reasoning, where agents may converge to an incorrect answer due to shared perceptual errors. (b) EVA actively seeks and verifies visual evidence through tool use and replanning, ensuring that the final answer is grounded in reliable observations.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2608.07437",
+      "title": "Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing",
+      "authors": [
+        "Jiacheng Miao",
+        "Jin Mu",
+        "Guanhua Chen",
+        "James Zou"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces Fisher-R1, an LLM agent trained to perform reliable hypothesis testing. The core method involves training the agent on a new benchmark, P-Bench, which specifically evaluates the statistical validity of p-values, a failure mode missed by existing benchmarks. The contribution is a more trustworthy LLM agent capable of accurate scientific inference by ensuring statistically sound p-value calculations.",
+      "url": "https://arxiv.org/abs/2608.07437",
+      "pdf_url": "https://arxiv.org/pdf/2608.07437",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2611.33676",
+      "title": "Interactive Proofs as a Unified Framework for Evaluating and Leveraging Verifiable Proof Generation by LLM Agents",
+      "authors": [
+        "Yankai Shu",
+        "Xingyu Zhao",
+        "Chuan Mao",
+        "Congchi Yin"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces Merlin-Bench, a novel framework for evaluating LLM agents' ability to generate verifiable proofs. It leverages interactive proof systems, treating LLM agents as provers that interact with a formal verifier. The core contribution is a protocol-agnostic evaluation method and a benchmark of 100 test cases, enabling a standardized assessment of LLM proof generation capabilities.",
+      "url": "https://arxiv.org/abs/2611.33676",
+      "pdf_url": "https://arxiv.org/pdf/2611.33676",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2512.00672",
+      "title": "ML-Tool-Bench: Tool-Augmented Planning for ML Tasks",
+      "authors": [
+        "Yaswanth Chittepu",
+        "Raghavendra Addanki",
+        "Tung Mai",
+        "Anup Rao",
+        "Branislav Kveton"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "This paper introduces ML-Tool-Bench, a novel benchmark for evaluating ML agents that use specialized tools for complex data science tasks. Its core method involves assessing agents' planning capabilities across 15 tabular ML challenges using 61 curated tools, moving beyond simple tool selection or argument extraction. The contribution lies in providing a more realistic and comprehensive evaluation framework for the sophisticated planning required by autonomous ML agents.",
+      "url": "https://arxiv.org/abs/2512.00672",
+      "pdf_url": "https://arxiv.org/pdf/2512.00672",
+      "score": 9.0,
+      "figure_url": "https://arxiv.org/html/2512.00672v3/figs/scratchpad.png",
+      "figure_caption": "An illustration of our named-object management scheme. Green circles denote tool calls; the blue rectangle denotes the scratchpad (key–value store). Arrows into tools indicate inputs; arrows out indicate outputs. Tools vary by read-write behavior: read_csv (set), fill_nans_with / fit_model / predict (get–set), and create_feature (override). Two read_csv calls load train and test data separately.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2505.12707",
+      "title": "PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI",
+      "authors": [
+        "Yingchen He",
+        "Christian D. Weilbach",
+        "Martyna E. Wojciechowska",
+        "Yiyuan Sun",
+        "Jason Yoo"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "abstract": "PLAICraft introduces a large-scale, time-aligned dataset of multiplayer Minecraft interactions, capturing video, audio, and precise mouse/keyboard actions. This dataset enables the study of complex, embodied AI agents by providing a rich, open-ended environment with millisecond-level synchronization across modalities. It also includes an evaluation suite for benchmarking agent capabilities in areas like language grounding and spatial awareness.",
+      "url": "https://arxiv.org/abs/2505.12707",
+      "pdf_url": "https://arxiv.org/pdf/2505.12707",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2409.00696",
+      "title": "Polyrating: A Cost-Effective and Bias-Aware Rating System for LLM Evaluation",
+      "authors": [
+        "Jasper Dekoninck",
+        "Maximilian Baader",
+        "Martin Vechev"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Polyrating is a novel LLM evaluation system that uses maximum a posteriori estimation to address the cost and bias issues in current rating methods. It quantifies human rater biases and significantly reduces evaluation costs by leveraging existing benchmark scores. This allows for fairer, more nuanced, and cost-effective comparisons of LLM performance across different tasks.",
+      "url": "https://arxiv.org/abs/2409.00696",
+      "pdf_url": "https://arxiv.org/pdf/2409.00696",
+      "score": 9.0,
+      "figure_url": "https://arxiv.org/html/2409.00696v5/figures/overview/code.png",
+      "figure_caption": "Overview of Polyrating . Given preference datasets of n n samples for k k models over various tasks, the standard approach needs to fit separate and independent ratings for each task and cannot leverage continuous features. In contrast, Polyrating fits a single linear model for all tasks and can leverage continuous features. Attribution in App. A .",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2607.02781",
+      "title": "Safe Inference-Time Alignment via Lagrangian Reward Augmentation",
+      "authors": [
+        "Yaswanth Chittepu",
+        "Ativ Joshi",
+        "Sohini Chintala",
+        "Scott Niekum"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "This paper introduces Lagrangian Reward Augmentation (LARA), a novel framework for inference-time alignment of language models under safety constraints. LARA reformulates the problem as a one-dimensional convex optimization by dualizing the safety constraint, allowing for a single, non-negative dual variable to guide alignment. This calibrated dual variable then augments existing reward signals, enabling safe and efficient steering of frozen language models without requiring weight updates.",
+      "url": "https://arxiv.org/abs/2607.02781",
+      "pdf_url": "https://arxiv.org/pdf/2607.02781",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2605.06068",
+      "title": "VibeServe: Can AI Agents Build Bespoke LLM Serving Systems?",
+      "authors": [
+        "Keisuke Kamahori",
+        "Shihang Li",
+        "Simon Peter",
+        "Baris Kasikci"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.DC"
+      ],
+      "abstract": "This paper introduces VibeServe, an AI agentic loop that autonomously builds customized LLM serving systems. Instead of a single, general-purpose stack, VibeServe generates bespoke systems tailored to specific usage scenarios by planning, implementing, and evaluating candidate designs. Its core contribution lies in demonstrating that AI agents can create highly optimized serving solutions, outperforming existing systems, particularly in non-standard or hardware-specific settings.",
+      "url": "https://arxiv.org/abs/2605.06068",
+      "pdf_url": "https://arxiv.org/pdf/2605.06068",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2611.15735",
+      "title": "Where Is Uncertainty Observed? A Mechanistic Understanding of Uncertainty Quantification in LLMs",
+      "authors": [
+        "Xiaoyu Liang",
+        "Virginia Ceccatelli",
+        "Aliai Eusebi",
+        "Tobias Braun",
+        "Nils Loose"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "This paper proposes a mechanistic framework for understanding uncertainty quantification (UQ) in LLMs by identifying four \"observation lenses\" within the model's computation: structural, representational, distributional, and semantical. The core contribution is demonstrating how the choice of observation point significantly impacts an UQ method's ability to accurately assess reliability, offering a principled way to select appropriate UQ techniques based on the information accessible at each stage.",
+      "url": "https://arxiv.org/abs/2611.15735",
+      "pdf_url": "https://arxiv.org/pdf/2611.15735",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2611.26073",
+      "title": "AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators",
+      "authors": [
+        "Nagham Omar",
+        "Rotem Dror",
+        "Almog Gueta",
+        "Avigdor Gal",
+        "Roi Reichart"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "This paper introduces AltRA-Test, a statistical method to evaluate if Large Language Models (LLMs) can replace human annotators in large-scale settings where annotators are not shared across all items. AltRA-Test uses a bootstrap resampling approach to create comparable all-human and mixed human-LLM annotation panels, determining if LLM replacement is justified by comparing their inter-annotator agreement.",
+      "url": "https://arxiv.org/abs/2611.26073",
+      "pdf_url": "https://arxiv.org/pdf/2611.26073",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2607.23586",
+      "title": "Are You Still the Agent I Authorized? Earned Authority under a Fixed Ceiling for Evolving Agents",
+      "authors": [
+        "Zhaoxi Zhang",
+        "Xiaomei Zhang"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ],
+      "abstract": "This paper addresses the authorization problem for evolving AI agents. It proposes a method to ensure that an agent's ongoing access to tools remains valid even as the agent learns and changes. The core contribution is a \"state-bound model\" that defines a fixed \"effect ceiling\" and a \"transition envelope\" to manage how an agent's authority can adapt over time without exceeding the original user's intent.",
+      "url": "https://arxiv.org/abs/2607.23586",
+      "pdf_url": "https://arxiv.org/pdf/2607.23586",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2611.32316",
+      "title": "ASTERISM: Do Multimodal LLMs Actually Look at All the Images?",
+      "authors": [
+        "Chanseul Cho",
+        "Dongwoo Kim",
+        "Noori Bae",
+        "Seungjae Moon",
+        "Seongsu Lee"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "abstract": "This paper investigates whether multimodal LLMs truly utilize all provided images. They found that a significant portion of existing benchmarks can be solved using just one image, leading to a \"single-image shortcut\" where models achieve high accuracy without cross-image reasoning. To address this, they introduce ASTERISM, a new benchmark comprising over 18,000 items that demonstrably require multi-image evidence.",
+      "url": "https://arxiv.org/abs/2611.32316",
+      "pdf_url": "https://arxiv.org/pdf/2611.32316",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2606.06462",
+      "title": "Benchmark Everything Everywhere All at Once",
+      "authors": [
+        "Shiyun Xiong",
+        "Dongming Wu",
+        "Peiwen Sun",
+        "Yuang Ai",
+        "Bokang Yang"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces BenchHarness, an autonomous system that automates the creation of new benchmarks for LLMs and MLLMs. BenchHarness coordinates agents and tools to analyze requirements, find datasets, and construct validated benchmarks, addressing the limitations of manual creation and existing partial automation. Its contribution lies in enabling efficient, end-to-end benchmark customization to better evaluate and differentiate increasingly capable models.",
+      "url": "https://arxiv.org/abs/2606.06462",
+      "pdf_url": "https://arxiv.org/pdf/2606.06462",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2603.22305",
+      "title": "Benchmarking LLM-Based Investment Advisor Agents for Asset Allocation in the Chinese ETF Market: Overview of NLPCC 2026 Shared Task 4",
+      "authors": [
+        "Liyuan Chen",
+        "Shilong Li",
+        "Jiangpeng Yan",
+        "Shuoling Liu",
+        "Xi Cheng"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "This paper introduces CN-Buzz2Portfolio, a benchmark for evaluating LLM-based investment advisors in the Chinese ETF market. The core method involves training agents to process financial news and historical data to perform news filtering, ETF mapping, and risk-controlled portfolio construction. Its main contribution is providing a standardized, reproducible framework and a baseline for fair comparison of LLM performance in this domain, addressing a gap in existing research.",
+      "url": "https://arxiv.org/abs/2603.22305",
+      "pdf_url": "https://arxiv.org/pdf/2603.22305",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2603.22305v2/assets/teaser_new.png",
+      "figure_caption": "Overview of CN-Buzz2Portfolio benchmark pipeline as the NLPCC 2026 Shared Task 4. Two core inputs are provided for investment agents: timestamped market-wide stream of trending Chinese financial news and historical ETF price-volume time series. Participants design Agents that filter events, fuse textual and quantitative market signals, interpret market implications, and construct portfolios for the Macro-Asset Allocation and Sector-Rotation Allocation tracks under a standardized evaluation platform. AR, SR, and MDD denote annualized return, Sharpe ratio and maximum drawdown.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2509.10297",
+      "title": "Beyond Moral Performance: Empirical Assessment of LLMs' Moral Competence Through Judgment Stability",
+      "authors": [
+        "Eoin O'Doherty",
+        "Nicole Weinrauch",
+        "Andrew Talone",
+        "Uri Klempner",
+        "Pablo Biedma"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper moves beyond simply evaluating LLMs' moral outputs to assessing their underlying moral competence. The core method involves testing LLM stability in ranking ethical frameworks when morally irrelevant details of dilemmas are varied. The key contribution is the finding that LLMs exhibit a consistent preference for care and virtue ethics over libertarianism, demonstrating a stable, albeit specific, moral reasoning capacity.",
+      "url": "https://arxiv.org/abs/2509.10297",
+      "pdf_url": "https://arxiv.org/pdf/2509.10297",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2509.10297v2/figures/fig1_dataset_overview.png",
+      "figure_caption": "Overview of the evaluation dataset. The dataset consists of 18 ethical dilemma scenarios distributed evenly across six thematic domains. For each scenario, five outcomes were constructed, each recommending an action and justifying it by one of five ethical frameworks.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2611.32780",
+      "title": "C3H: Compression-to-Consensus Criteria Hijacking in Multimodal LLM Recommender Systems",
+      "authors": [
+        "Guowei Guan",
+        "Yurong Hao",
+        "Jiaming Zhang",
+        "Fuyao Zhang",
+        "Wei Yang Bryan Lim"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ],
+      "abstract": "This paper introduces C3H, a novel inference-time attack that exploits a vulnerability in multimodal recommender systems. The core method is to hijack the \"compression-to-consensus\" (C2C) bias, where content that survives compression and gains cross-modal agreement is disproportionately favored. C3H's contribution is demonstrating that this bias can be exploited by tailoring an item's multimodal content to align with the system's implicit decision criteria, thereby promoting the target item without traditional adversarial perturbations.",
+      "url": "https://arxiv.org/abs/2611.32780",
+      "pdf_url": "https://arxiv.org/pdf/2611.32780",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2611.32780v2/C3H.png",
+      "figure_caption": "The schematic overview of C3H . Under a strict zero-query setting, the framework operates in two stages: (1) Cue Scoring (Stage I) ranks candidate cues from ( t 0 , v 0 ) (t_{0},v_{0}) by compression-survivability κ ^ \\( \\hat{\\kappa} \\) and cross-modal consensus χ ^ \\( \\hat{\\chi} \\) , selecting a hero cue f h f_{h} and a secondary cue f s f_{s} by joint score S = κ ~ ⋅ χ ~ S=\\( \\tilde{\\kappa} \\)\\( \\cdot \\)\\( \\tilde{\\chi} \\) . (2) Stealthy Editing (Stage II) amplifies f h , f s f_{h},f_{s} via text shaping and a low-distortion image transform, gated against the stealthiness set ℬ \\( \\mathcal{B} \\) .",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2611.33836",
+      "title": "Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?",
+      "authors": [
+        "Yixuan Duan",
+        "Kexin Geng",
+        "Hanwen Xu",
+        "Wei Qiu"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces LANTERN, a framework that enables Multimodal Large Language Models (MLLMs) to improve their ability to detect small brain metastases. LANTERN uses an error-driven recursive learning process where the MLLM learns from its own missed detections. The core contribution is a novel method for MLLM self-improvement that avoids manual trial-and-error and test data, leading to better lesion-finding capabilities.",
+      "url": "https://arxiv.org/abs/2611.33836",
+      "pdf_url": "https://arxiv.org/pdf/2611.33836",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2611.33836v1/fig/pipeline.png",
+      "figure_caption": "One round of LANTERN , shown on round 3. (1) The failure census assigns every missed validation lesion one cause. (2) The mentor pre-registers a hypothesis and implements one revision at one of four levels. (3) A frozen examiner accepts or rejects it on validation only ( Sec. 3 ).",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2611.33909",
+      "title": "EGSE: Evidence-Grounded Skill Evolution for Medical Reasoning Agents",
+      "authors": [
+        "Mingyuan Li",
+        "Tong Jia",
+        "Ziyuan Yang",
+        "Wenbo Qi",
+        "Haoran Wang"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "EGSE addresses the challenge of reusing historical experience in medical reasoning agents by distilling past dialogues into reusable, evidence-grounded conditional workflows. It progressively refines a skill library by evaluating intermediate reasoning and tool use, contrasting successful and failed attempts to extract best practices and guidance. This framework ensures that synthesized advice is supported by traceable source dialogues, improving the reliability and reusability of medical agents.",
+      "url": "https://arxiv.org/abs/2611.33909",
+      "pdf_url": "https://arxiv.org/pdf/2611.33909",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2611.33909v1/figures/figure1.jpg",
+      "figure_caption": "Illustration of conditional skills distilled from historical agent dialogues for medical image interpretation. A conditional skill abstracts reusable reasoning patterns into three stages: identifying relevant cues, examining discriminative imaging features, and evaluating competing explanations. Without the skill, the ReAct agent blindly invokes tools, pursues misleading intermediate findings, and overlooks question-specific clinical cues, resulting in an incorrect diagnosis of pericardial cyst after nine tool calls and one execution failure. With the skill, the agent integrates imaging findings with anatomical context and correctly identifies a Morgagni hernia in only five tool calls.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    }
+  ],
+  "papers": [
+    {
+      "id": "2609.37054",
+      "title": "ACTR: Aligning Thoughts and Responses for Multilingual Safety in Reasoning LLMs",
+      "authors": [
+        "Xianhui Zhang",
+        "Jian Yu",
+        "Chengyu Xie",
+        "Chenhang Cui",
+        "Shuyi Miao"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces ACTR, a framework to improve multilingual safety in reasoning LLMs. It addresses the problem of models generating unsafe responses in non-high-resource languages despite identifying safety risks in their reasoning. ACTR aligns cross-lingual thoughts and responses by using a \"think gap score\" to measure the safety gap between languages and identifying important neurons for safety.",
+      "url": "https://arxiv.org/abs/2609.37054",
+      "pdf_url": "https://arxiv.org/pdf/2609.37054",
+      "score": 9.0,
+      "figure_url": "https://arxiv.org/html/2609.37054v3/motivaiton_modify.png",
+      "figure_caption": "Cross-lingual Thought–Response Safety Disconnect. Models may identify risks in English reasoning yet produce unsafe responses in NHR languages.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2611.33897",
+      "title": "EATS: Scaling Tool-Use Experience for Medical Reasoning Agents",
+      "authors": [
+        "Mingyuan Li",
+        "Tong Jia",
+        "Haoran Wang",
+        "Wenbo Qi",
+        "Ziyuan Yang"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces EATS, a novel method to improve tool selection for medical reasoning agents. EATS addresses the challenge of LLMs lacking sufficient exposure to specialized medical tools by building a memory of past tool-use experiences. This memory, containing queries, tool choices, and feedback, is then used to guide tool selection for new queries, enhancing the agent's ability to effectively utilize these tools without requiring additional supervised training.",
+      "url": "https://arxiv.org/abs/2611.33897",
+      "pdf_url": "https://arxiv.org/pdf/2611.33897",
+      "score": 9.0,
+      "figure_url": "https://arxiv.org/html/2611.33897v1/figures/problem.png",
+      "figure_caption": "Illustration of tool-use experience for tool selection. Without tool-use references (e.g., tool reliability and case similarity), the ReAct-style agent [ 41 , 11 ] selects T-VQA [ 18 ] and produces an incorrect answer. With tool-reliability information retrieved from similar past cases, it selects T-DGN [ 7 ] and produces the correct answer.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2611.33706",
+      "title": "EVA: Evidence-seeking Visual Agent for Hallucination-Resistant Multimodal Reasoning",
+      "authors": [
+        "Ting Lei",
+        "Yu Chen",
+        "Yang Liu"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "EVA, the Evidence-seeking Visual Agent, tackles hallucination in multimodal models by treating reasoning as an explicit evidence acquisition and verification process. Its core method involves an iterative execution pipeline that dynamically refines tool usage based on observations (Iterative Tool Replanning) and rigorously checks for consistency between obtained evidence and the model's reasoning (Evidence Consistency Verification). This approach aims to make multimodal reasoning more robust and resistant to unverified visual assumptions.",
+      "url": "https://arxiv.org/abs/2611.33706",
+      "pdf_url": "https://arxiv.org/pdf/2611.33706",
+      "score": 9.0,
+      "figure_url": "https://arxiv.org/html/2611.33706v1/figures/teaser.png",
+      "figure_caption": "Opinion-driven vs. evidence-driven multimodal reasoning. (a) Existing methods rely on multi-agent debate or iterative reasoning, where agents may converge to an incorrect answer due to shared perceptual errors. (b) EVA actively seeks and verifies visual evidence through tool use and replanning, ensuring that the final answer is grounded in reliable observations.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2608.07437",
+      "title": "Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing",
+      "authors": [
+        "Jiacheng Miao",
+        "Jin Mu",
+        "Guanhua Chen",
+        "James Zou"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces Fisher-R1, an LLM agent trained to perform reliable hypothesis testing. The core method involves training the agent on a new benchmark, P-Bench, which specifically evaluates the statistical validity of p-values, a failure mode missed by existing benchmarks. The contribution is a more trustworthy LLM agent capable of accurate scientific inference by ensuring statistically sound p-value calculations.",
+      "url": "https://arxiv.org/abs/2608.07437",
+      "pdf_url": "https://arxiv.org/pdf/2608.07437",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2611.33676",
+      "title": "Interactive Proofs as a Unified Framework for Evaluating and Leveraging Verifiable Proof Generation by LLM Agents",
+      "authors": [
+        "Yankai Shu",
+        "Xingyu Zhao",
+        "Chuan Mao",
+        "Congchi Yin"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces Merlin-Bench, a novel framework for evaluating LLM agents' ability to generate verifiable proofs. It leverages interactive proof systems, treating LLM agents as provers that interact with a formal verifier. The core contribution is a protocol-agnostic evaluation method and a benchmark of 100 test cases, enabling a standardized assessment of LLM proof generation capabilities.",
+      "url": "https://arxiv.org/abs/2611.33676",
+      "pdf_url": "https://arxiv.org/pdf/2611.33676",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2512.00672",
+      "title": "ML-Tool-Bench: Tool-Augmented Planning for ML Tasks",
+      "authors": [
+        "Yaswanth Chittepu",
+        "Raghavendra Addanki",
+        "Tung Mai",
+        "Anup Rao",
+        "Branislav Kveton"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "This paper introduces ML-Tool-Bench, a novel benchmark for evaluating ML agents that use specialized tools for complex data science tasks. Its core method involves assessing agents' planning capabilities across 15 tabular ML challenges using 61 curated tools, moving beyond simple tool selection or argument extraction. The contribution lies in providing a more realistic and comprehensive evaluation framework for the sophisticated planning required by autonomous ML agents.",
+      "url": "https://arxiv.org/abs/2512.00672",
+      "pdf_url": "https://arxiv.org/pdf/2512.00672",
+      "score": 9.0,
+      "figure_url": "https://arxiv.org/html/2512.00672v3/figs/scratchpad.png",
+      "figure_caption": "An illustration of our named-object management scheme. Green circles denote tool calls; the blue rectangle denotes the scratchpad (key–value store). Arrows into tools indicate inputs; arrows out indicate outputs. Tools vary by read-write behavior: read_csv (set), fill_nans_with / fit_model / predict (get–set), and create_feature (override). Two read_csv calls load train and test data separately.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2505.12707",
+      "title": "PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI",
+      "authors": [
+        "Yingchen He",
+        "Christian D. Weilbach",
+        "Martyna E. Wojciechowska",
+        "Yiyuan Sun",
+        "Jason Yoo"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "abstract": "PLAICraft introduces a large-scale, time-aligned dataset of multiplayer Minecraft interactions, capturing video, audio, and precise mouse/keyboard actions. This dataset enables the study of complex, embodied AI agents by providing a rich, open-ended environment with millisecond-level synchronization across modalities. It also includes an evaluation suite for benchmarking agent capabilities in areas like language grounding and spatial awareness.",
+      "url": "https://arxiv.org/abs/2505.12707",
+      "pdf_url": "https://arxiv.org/pdf/2505.12707",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2409.00696",
+      "title": "Polyrating: A Cost-Effective and Bias-Aware Rating System for LLM Evaluation",
+      "authors": [
+        "Jasper Dekoninck",
+        "Maximilian Baader",
+        "Martin Vechev"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Polyrating is a novel LLM evaluation system that uses maximum a posteriori estimation to address the cost and bias issues in current rating methods. It quantifies human rater biases and significantly reduces evaluation costs by leveraging existing benchmark scores. This allows for fairer, more nuanced, and cost-effective comparisons of LLM performance across different tasks.",
+      "url": "https://arxiv.org/abs/2409.00696",
+      "pdf_url": "https://arxiv.org/pdf/2409.00696",
+      "score": 9.0,
+      "figure_url": "https://arxiv.org/html/2409.00696v5/figures/overview/code.png",
+      "figure_caption": "Overview of Polyrating . Given preference datasets of n n samples for k k models over various tasks, the standard approach needs to fit separate and independent ratings for each task and cannot leverage continuous features. In contrast, Polyrating fits a single linear model for all tasks and can leverage continuous features. Attribution in App. A .",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2607.02781",
+      "title": "Safe Inference-Time Alignment via Lagrangian Reward Augmentation",
+      "authors": [
+        "Yaswanth Chittepu",
+        "Ativ Joshi",
+        "Sohini Chintala",
+        "Scott Niekum"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "This paper introduces Lagrangian Reward Augmentation (LARA), a novel framework for inference-time alignment of language models under safety constraints. LARA reformulates the problem as a one-dimensional convex optimization by dualizing the safety constraint, allowing for a single, non-negative dual variable to guide alignment. This calibrated dual variable then augments existing reward signals, enabling safe and efficient steering of frozen language models without requiring weight updates.",
+      "url": "https://arxiv.org/abs/2607.02781",
+      "pdf_url": "https://arxiv.org/pdf/2607.02781",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2605.06068",
+      "title": "VibeServe: Can AI Agents Build Bespoke LLM Serving Systems?",
+      "authors": [
+        "Keisuke Kamahori",
+        "Shihang Li",
+        "Simon Peter",
+        "Baris Kasikci"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.DC"
+      ],
+      "abstract": "This paper introduces VibeServe, an AI agentic loop that autonomously builds customized LLM serving systems. Instead of a single, general-purpose stack, VibeServe generates bespoke systems tailored to specific usage scenarios by planning, implementing, and evaluating candidate designs. Its core contribution lies in demonstrating that AI agents can create highly optimized serving solutions, outperforming existing systems, particularly in non-standard or hardware-specific settings.",
+      "url": "https://arxiv.org/abs/2605.06068",
+      "pdf_url": "https://arxiv.org/pdf/2605.06068",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2611.15735",
+      "title": "Where Is Uncertainty Observed? A Mechanistic Understanding of Uncertainty Quantification in LLMs",
+      "authors": [
+        "Xiaoyu Liang",
+        "Virginia Ceccatelli",
+        "Aliai Eusebi",
+        "Tobias Braun",
+        "Nils Loose"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "This paper proposes a mechanistic framework for understanding uncertainty quantification (UQ) in LLMs by identifying four \"observation lenses\" within the model's computation: structural, representational, distributional, and semantical. The core contribution is demonstrating how the choice of observation point significantly impacts an UQ method's ability to accurately assess reliability, offering a principled way to select appropriate UQ techniques based on the information accessible at each stage.",
+      "url": "https://arxiv.org/abs/2611.15735",
+      "pdf_url": "https://arxiv.org/pdf/2611.15735",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2611.26073",
+      "title": "AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators",
+      "authors": [
+        "Nagham Omar",
+        "Rotem Dror",
+        "Almog Gueta",
+        "Avigdor Gal",
+        "Roi Reichart"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "This paper introduces AltRA-Test, a statistical method to evaluate if Large Language Models (LLMs) can replace human annotators in large-scale settings where annotators are not shared across all items. AltRA-Test uses a bootstrap resampling approach to create comparable all-human and mixed human-LLM annotation panels, determining if LLM replacement is justified by comparing their inter-annotator agreement.",
+      "url": "https://arxiv.org/abs/2611.26073",
+      "pdf_url": "https://arxiv.org/pdf/2611.26073",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2607.23586",
+      "title": "Are You Still the Agent I Authorized? Earned Authority under a Fixed Ceiling for Evolving Agents",
+      "authors": [
+        "Zhaoxi Zhang",
+        "Xiaomei Zhang"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ],
+      "abstract": "This paper addresses the authorization problem for evolving AI agents. It proposes a method to ensure that an agent's ongoing access to tools remains valid even as the agent learns and changes. The core contribution is a \"state-bound model\" that defines a fixed \"effect ceiling\" and a \"transition envelope\" to manage how an agent's authority can adapt over time without exceeding the original user's intent.",
+      "url": "https://arxiv.org/abs/2607.23586",
+      "pdf_url": "https://arxiv.org/pdf/2607.23586",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2611.32316",
+      "title": "ASTERISM: Do Multimodal LLMs Actually Look at All the Images?",
+      "authors": [
+        "Chanseul Cho",
+        "Dongwoo Kim",
+        "Noori Bae",
+        "Seungjae Moon",
+        "Seongsu Lee"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "abstract": "This paper investigates whether multimodal LLMs truly utilize all provided images. They found that a significant portion of existing benchmarks can be solved using just one image, leading to a \"single-image shortcut\" where models achieve high accuracy without cross-image reasoning. To address this, they introduce ASTERISM, a new benchmark comprising over 18,000 items that demonstrably require multi-image evidence.",
+      "url": "https://arxiv.org/abs/2611.32316",
+      "pdf_url": "https://arxiv.org/pdf/2611.32316",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2606.06462",
+      "title": "Benchmark Everything Everywhere All at Once",
+      "authors": [
+        "Shiyun Xiong",
+        "Dongming Wu",
+        "Peiwen Sun",
+        "Yuang Ai",
+        "Bokang Yang"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces BenchHarness, an autonomous system that automates the creation of new benchmarks for LLMs and MLLMs. BenchHarness coordinates agents and tools to analyze requirements, find datasets, and construct validated benchmarks, addressing the limitations of manual creation and existing partial automation. Its contribution lies in enabling efficient, end-to-end benchmark customization to better evaluate and differentiate increasingly capable models.",
+      "url": "https://arxiv.org/abs/2606.06462",
+      "pdf_url": "https://arxiv.org/pdf/2606.06462",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2603.22305",
+      "title": "Benchmarking LLM-Based Investment Advisor Agents for Asset Allocation in the Chinese ETF Market: Overview of NLPCC 2026 Shared Task 4",
+      "authors": [
+        "Liyuan Chen",
+        "Shilong Li",
+        "Jiangpeng Yan",
+        "Shuoling Liu",
+        "Xi Cheng"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "This paper introduces CN-Buzz2Portfolio, a benchmark for evaluating LLM-based investment advisors in the Chinese ETF market. The core method involves training agents to process financial news and historical data to perform news filtering, ETF mapping, and risk-controlled portfolio construction. Its main contribution is providing a standardized, reproducible framework and a baseline for fair comparison of LLM performance in this domain, addressing a gap in existing research.",
+      "url": "https://arxiv.org/abs/2603.22305",
+      "pdf_url": "https://arxiv.org/pdf/2603.22305",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2603.22305v2/assets/teaser_new.png",
+      "figure_caption": "Overview of CN-Buzz2Portfolio benchmark pipeline as the NLPCC 2026 Shared Task 4. Two core inputs are provided for investment agents: timestamped market-wide stream of trending Chinese financial news and historical ETF price-volume time series. Participants design Agents that filter events, fuse textual and quantitative market signals, interpret market implications, and construct portfolios for the Macro-Asset Allocation and Sector-Rotation Allocation tracks under a standardized evaluation platform. AR, SR, and MDD denote annualized return, Sharpe ratio and maximum drawdown.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2509.10297",
+      "title": "Beyond Moral Performance: Empirical Assessment of LLMs' Moral Competence Through Judgment Stability",
+      "authors": [
+        "Eoin O'Doherty",
+        "Nicole Weinrauch",
+        "Andrew Talone",
+        "Uri Klempner",
+        "Pablo Biedma"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper moves beyond simply evaluating LLMs' moral outputs to assessing their underlying moral competence. The core method involves testing LLM stability in ranking ethical frameworks when morally irrelevant details of dilemmas are varied. The key contribution is the finding that LLMs exhibit a consistent preference for care and virtue ethics over libertarianism, demonstrating a stable, albeit specific, moral reasoning capacity.",
+      "url": "https://arxiv.org/abs/2509.10297",
+      "pdf_url": "https://arxiv.org/pdf/2509.10297",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2509.10297v2/figures/fig1_dataset_overview.png",
+      "figure_caption": "Overview of the evaluation dataset. The dataset consists of 18 ethical dilemma scenarios distributed evenly across six thematic domains. For each scenario, five outcomes were constructed, each recommending an action and justifying it by one of five ethical frameworks.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2611.32780",
+      "title": "C3H: Compression-to-Consensus Criteria Hijacking in Multimodal LLM Recommender Systems",
+      "authors": [
+        "Guowei Guan",
+        "Yurong Hao",
+        "Jiaming Zhang",
+        "Fuyao Zhang",
+        "Wei Yang Bryan Lim"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ],
+      "abstract": "This paper introduces C3H, a novel inference-time attack that exploits a vulnerability in multimodal recommender systems. The core method is to hijack the \"compression-to-consensus\" (C2C) bias, where content that survives compression and gains cross-modal agreement is disproportionately favored. C3H's contribution is demonstrating that this bias can be exploited by tailoring an item's multimodal content to align with the system's implicit decision criteria, thereby promoting the target item without traditional adversarial perturbations.",
+      "url": "https://arxiv.org/abs/2611.32780",
+      "pdf_url": "https://arxiv.org/pdf/2611.32780",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2611.32780v2/C3H.png",
+      "figure_caption": "The schematic overview of C3H . Under a strict zero-query setting, the framework operates in two stages: (1) Cue Scoring (Stage I) ranks candidate cues from ( t 0 , v 0 ) (t_{0},v_{0}) by compression-survivability κ ^ \\( \\hat{\\kappa} \\) and cross-modal consensus χ ^ \\( \\hat{\\chi} \\) , selecting a hero cue f h f_{h} and a secondary cue f s f_{s} by joint score S = κ ~ ⋅ χ ~ S=\\( \\tilde{\\kappa} \\)\\( \\cdot \\)\\( \\tilde{\\chi} \\) . (2) Stealthy Editing (Stage II) amplifies f h , f s f_{h},f_{s} via text shaping and a low-distortion image transform, gated against the stealthiness set ℬ \\( \\mathcal{B} \\) .",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2611.33836",
+      "title": "Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?",
+      "authors": [
+        "Yixuan Duan",
+        "Kexin Geng",
+        "Hanwen Xu",
+        "Wei Qiu"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces LANTERN, a framework that enables Multimodal Large Language Models (MLLMs) to improve their ability to detect small brain metastases. LANTERN uses an error-driven recursive learning process where the MLLM learns from its own missed detections. The core contribution is a novel method for MLLM self-improvement that avoids manual trial-and-error and test data, leading to better lesion-finding capabilities.",
+      "url": "https://arxiv.org/abs/2611.33836",
+      "pdf_url": "https://arxiv.org/pdf/2611.33836",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2611.33836v1/fig/pipeline.png",
+      "figure_caption": "One round of LANTERN , shown on round 3. (1) The failure census assigns every missed validation lesion one cause. (2) The mentor pre-registers a hypothesis and implements one revision at one of four levels. (3) A frozen examiner accepts or rejects it on validation only ( Sec. 3 ).",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2611.33909",
+      "title": "EGSE: Evidence-Grounded Skill Evolution for Medical Reasoning Agents",
+      "authors": [
+        "Mingyuan Li",
+        "Tong Jia",
+        "Ziyuan Yang",
+        "Wenbo Qi",
+        "Haoran Wang"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "EGSE addresses the challenge of reusing historical experience in medical reasoning agents by distilling past dialogues into reusable, evidence-grounded conditional workflows. It progressively refines a skill library by evaluating intermediate reasoning and tool use, contrasting successful and failed attempts to extract best practices and guidance. This framework ensures that synthesized advice is supported by traceable source dialogues, improving the reliability and reusability of medical agents.",
+      "url": "https://arxiv.org/abs/2611.33909",
+      "pdf_url": "https://arxiv.org/pdf/2611.33909",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2611.33909v1/figures/figure1.jpg",
+      "figure_caption": "Illustration of conditional skills distilled from historical agent dialogues for medical image interpretation. A conditional skill abstracts reusable reasoning patterns into three stages: identifying relevant cues, examining discriminative imaging features, and evaluating competing explanations. Without the skill, the ReAct agent blindly invokes tools, pursues misleading intermediate findings, and overlooks question-specific clinical cues, resulting in an incorrect diagnosis of pericardial cyst after nine tool calls and one execution failure. With the skill, the agent integrates imaging findings with anatomical context and correctly identifies a Morgagni hernia in only five tool calls.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    }
+  ],
+  "hacker_news": [
+    {
+      "id": 50717029,
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "score": 399,
+      "created_at": "2026-12-01T16:27:59Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50717029",
+      "summary": "Claude's 5-minute prompt cache offers faster responses than GPT's 30-minute cache, but the article explores the potential cost implications of these differing caching strategies."
+    },
+    {
+      "id": 50717614,
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "score": 243,
+      "created_at": "2026-12-01T17:06:27Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50717614",
+      "summary": "Google DeepMind's CellGemma is a new AI model that predicts cellular responses to help accelerate cancer research by understanding how cells react to various stimuli."
+    },
+    {
+      "id": 50713966,
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "score": 219,
+      "created_at": "2026-12-01T12:13:00Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50713966",
+      "summary": "This Linux kernel mailing list post discusses how Squashfs improvements are addressing various AI-related issues and style problems within the system."
+    },
+    {
+      "id": 50724017,
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "score": 211,
+      "created_at": "2026-12-02T01:56:11Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50724017",
+      "summary": "AI illustrations generated from code offer greater utility than those from image models because they are more controllable and adaptable for specific purposes."
+    },
+    {
+      "id": 50718594,
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "score": 194,
+      "created_at": "2026-12-01T18:05:55Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50718594",
+      "summary": "Michael Levin's \"Platonic Space Hypothesis\" proposes that complex biological behaviors emerge from abstract, non-physical organizational principles, not solely from physical components."
+    }
+  ],
+  "github_trending": [
+    {
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "stars_today": 1587,
+      "total_stars": 32300,
+      "language": "Python",
+      "topics": [],
+      "summary": "This Claude Code skill bundle provides 85 tools and 681 disclosed report patterns for bug hunting and red-teaming, covering 24 vulnerability classes and including enterprise identity and infrastructure attack matrices."
+    },
+    {
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars_today": 1022,
+      "total_stars": 330911,
+      "language": "Shell",
+      "topics": [],
+      "summary": "Superpowers is an agentic skills framework and software development methodology designed to enhance productivity and effectiveness in software projects."
+    },
+    {
+      "full_name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "stars_today": 618,
+      "total_stars": 69659,
+      "language": "Python",
+      "topics": [],
+      "summary": "CLI-Anything enables any software to become agent-native by providing a unified interface for AI agents to interact with command-line tools, facilitating automation and intelligent control."
+    },
+    {
+      "full_name": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "stars_today": 699,
+      "total_stars": 74563,
+      "language": "Python",
+      "topics": [],
+      "summary": "This repository, \"minimind,\" provides a streamlined framework to train a 64-million parameter large language model from scratch within a two-hour timeframe, making LLM development accessible and rapid."
+    },
+    {
+      "full_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "stars_today": 228,
+      "total_stars": 20946,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "This repository defines the specification for Cursor IDE plugins and hosts official plugins, enabling users to extend the IDE's functionality with custom tools and integrations."
+    },
+    {
+      "full_name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars_today": 814,
+      "total_stars": 214857,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "Firecrawl is a knowledge infrastructure that connects AI agents to the web and a vast library, enhancing their intelligence and capabilities."
+    },
+    {
+      "full_name": "nginx/nginx",
+      "url": "https://github.com/nginx/nginx",
+      "description": "The official NGINX Open Source repository.",
+      "stars_today": 145,
+      "total_stars": 34200,
+      "language": "C",
+      "topics": [],
+      "summary": "The official NGINX Open Source repository provides a high-performance, lightweight web server and reverse proxy, known for its event-driven architecture, scalability, and extensive feature set for handling concurrent connections."
+    },
+    {
+      "full_name": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "stars_today": 164,
+      "total_stars": 13537,
+      "language": "C++",
+      "topics": [],
+      "summary": "OpenVINO™ is an open-source toolkit that optimizes and deploys AI inference across various hardware, enabling efficient execution of deep learning models."
+    },
+    {
+      "full_name": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "stars_today": 897,
+      "total_stars": 77453,
+      "language": "HTML",
+      "topics": [],
+      "summary": "This repository provides self-contained HTML+SVG diagrams for various AI coding tools, offering 54 types without shadows or Mermaid syntax."
+    }
+  ],
+  "us_stocks": [],
+  "postdoc_jobs": [],
+  "jobs": [],
+  "supervisor_updates": [],
+  "weather": [
+    {
+      "query": "London",
+      "label": "London, England, United Kingdom",
+      "resolved_name": "London",
+      "region": "England",
+      "country": "United Kingdom",
+      "latitude": 51.50853,
+      "longitude": -0.12574,
+      "timezone": "Europe/London",
+      "forecast_date": "2026-12-02",
+      "condition": "Overcast",
+      "weather_code": 3,
+      "temperature_c": 12.9,
+      "apparent_temperature_c": 10.6,
+      "temp_max_c": 13.2,
+      "temp_min_c": 8.7,
+      "humidity_pct": 88,
+      "wind_speed_kmh": 17.6,
+      "precipitation_probability_pct": 99,
+      "is_day": true,
+      "sunrise": "2026-12-02T07:45",
+      "sunset": "2026-12-02T15:54",
+      "source": "Open-Meteo",
+      "source_url": "https://open-meteo.com/"
+    }
+  ]
+}
