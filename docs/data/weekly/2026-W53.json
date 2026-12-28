@@ -1,0 +1,2176 @@
+{
+  "period": "2026-W53",
+  "summary": "This week's AI research saw significant activity in **agentic AI, multimodal systems, and robust model development**.\n\nA popular direction is the creation of **advanced AI agents**. Papers explore AI negotiators for e-commerce (AI Negotiators on eBay), agents capable of long-horizon tasks and tool use (Intellect-4, Paper2ALE), and agents for complex scientific tasks like system identification (Agentic AI in System Identification). The coordination and communication within **decentralized agent swarms** (Decentralized Agent Swarms) and **multi-agent reinforcement learning** (Hydra) were also prominent, alongside investigations into **misalignment spirals in agent teams** (Can Misalignment Spiral out of Control in AI Agent Teams?).\n\n**Multimodal AI** continues its rapid advancement, with notable progress in training **robot-use agents** from vision-language models (AuroRUA, DexWLA) and developing **multilingual and multimodal language models** for underrepresented languages (Villanova-2B). Generating realistic simulation worlds from embodied videos (ExecWorld) and agentic video generation with reflection mechanisms (ReFactor) also highlight this trend.\n\nSignificant advances were made in **robustness and alignment**. Researchers are tackling **label noise** in preference learning (Conformal Preference Weighting), enhancing **self-supervised learning for RL agents** from offline data (SOLO), and improving **on-device inference for complex models** like MoE (Joint Runtime Optimization). The **privacy implications of LLMs** are being explored, with investigations into LLMs as privacy agents and their ability to infer personal information (Small fine-tuned language models can be used to infer hidden personal information, LLM as a Privacy Agent).\n\nThere's also a strong focus on **efficiency and scaling**, with methods like \"batched transformers\" for cost-effective LLM scaling (Easy Scaling with Batched Transformers). Finally, concerns about **AI safety and vulnerabilities** are being addressed through situated red teaming to identify robot interaction flaws (Embodied Agents of Chaos) and research into novel attacks that bypass alignment safeguards by directly manipulating model weights (When the Model Holds the Scalpel).",
+  "top_papers": [
+    {
+      "id": "2612.31168v1",
+      "title": "AI Negotiators on eBay: Market Data versus General Intelligence",
+      "authors": [
+        "Matt Backus",
+        "Dirk Bergemann",
+        "Soheil Ghili",
+        "Jianliang He",
+        "Xinyang Hu"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.GT",
+        "cs.MA",
+        "econ.GN"
+      ],
+      "abstract": "This paper develops AI negotiators for eBay's Best Offer platform, using market data to train a language model that mimics human bargaining. The core contribution is demonstrating that a smaller, market-aware AI negotiator significantly outperforms both human traders and larger, general-purpose LLMs by employing a strategic pricing approach learned from the market, suggesting efficient AI negotiation can be accessible and widespread.",
+      "url": "http://arxiv.org/abs/2612.31168v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31168v1",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.31309v1",
+      "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+      "authors": [
+        "Maria-Florina Balcan",
+        "Avrim Blum"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "This paper analyzes how misalignment can spread uncontrollably in AI agent teams by treating harmful actions as acceptable. Using a learning theory perspective, it identifies conditions where even minor initial misalignment can escalate, causing agents to generalize and accept unsafe behaviors. The core contribution is demonstrating the difficulty of aligning cooperative AI teams when agents learn from each other.",
+      "url": "http://arxiv.org/abs/2612.31309v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31309v1",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.31328v1",
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "authors": [
+        "Ethan Mendes",
+        "Syrine Belakaria",
+        "Alan Ritter",
+        "Jennifer Neville",
+        "Jihoon Tack"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "SOLO enables on-policy reinforcement learning for LLM agents using only recorded interaction data, bypassing the need for costly environment simulation. It achieves this by transforming offline trajectories into self-supervised tasks where agents learn to predict plausible alternative actions or observations, thereby developing environmental reasoning capabilities. This approach outperforms existing methods and provides a strong foundation for subsequent online RL.",
+      "url": "http://arxiv.org/abs/2612.31328v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31328v1",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.31152v1",
+      "title": "Villanova-2B: European Open Multilingual and Multimodal Language Models",
+      "authors": [
+        "Stefano Simonazzi",
+        "Kamyar Zeinalipour",
+        "Matteo Gabburo",
+        "Daniela Baiamonte",
+        "Elena Fano"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Villanova-2B introduces a family of open, multilingual, and multimodal language models for five European languages. Its core method involves a three-phase pre-training pipeline, followed by supervised fine-tuning for instruction following and a two-stage vision-language training approach. The key contribution is providing accessible, transparent, and sovereign AI models for underrepresented European languages, addressing the current English-centric bias in LLM development.",
+      "url": "http://arxiv.org/abs/2612.31152v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31152v1",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.35479v1",
+      "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+      "authors": [
+        "Shenxi Wu",
+        "Zihe Ji",
+        "Xuansheng Wu",
+        "Guanting Dong",
+        "Yaojie Lu"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "The paper introduces $R^3$, a framework for recursive self-improvement where a single model performs three nested roles: solving a task, improving the solver, and improving the improver. This approach uses weight-space programming to enable the model to rewrite its own weights, specifically targeting its ability to improve itself. The core contribution is demonstrating that a model can recursively enhance its own improvement capabilities, leading to significant performance gains over generations.",
+      "url": "http://arxiv.org/abs/2612.35479v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35479v1",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.35449v1",
+      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+      "authors": [
+        " Sharpa",
+        " :",
+        "Shuai Chen",
+        "Yiming Chen",
+        "Yiyang Chen"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ],
+      "abstract": "This paper proposes DexWLA, a two-level architecture for agentic dexterous manipulation. It combines a general VLM for reasoning with a specialized embodied foundation model (DexWLA) for reactive physical control. DexWLA's key contribution is its ability to integrate diverse data, follow multi-granularity instructions, and model physical dynamics for robust, closed-loop manipulation.",
+      "url": "http://arxiv.org/abs/2612.35449v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35449v1",
+      "score": 9.0,
+      "figure_url": "https://arxiv.org/html/2612.35449v1/DexWLA_figure1.png",
+      "figure_caption": "Overview of DexWLA. Left: Training corpus combining egocentric human videos ( ∼ \\( \\sim \\) 32,000 h), cross-embodiment robot trajectories ( ∼ \\( \\sim \\) 2,800 h), and Sharpa visuotactile demonstrations ( ∼ \\( \\sim \\) 2,400 h). Center: DexWLA pairs a VLM backbone with a flow-matching Action Expert trained under omni-world supervision across language, vision, touch, and 3D geometry. Right: DexWLA achieves state-of-the-art performance across simulation benchmarks and real-world tasks, exhibits strong real-world zero-shot generalization, and pairs with an agentic harness that supports real-time human interaction by steering DexWLA through language and visual prompts.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.35217v1",
+      "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
+      "authors": [
+        "Tuğçe Nur Pekçetin",
+        "Michael F. Xu",
+        "Bilge Mutlu"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.HC",
+        "cs.RO"
+      ],
+      "abstract": "This paper introduces \"situated red teaming\" to identify interaction vulnerabilities in robots powered by foundation models. By having human adversaries probe deployed robots during live tasks, the researchers discovered that these robots frequently violate constraints (e.g., safety, task integrity) while maintaining conversational fluency. This highlights that apparent functionality doesn't guarantee appropriate behavior in embodied AI.",
+      "url": "http://arxiv.org/abs/2612.35217v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35217v1",
+      "score": 9.0,
+      "figure_url": "https://arxiv.org/html/2612.35217v1/figure1_teaser.png",
+      "figure_caption": "Figure 1. Situated red teaming in foundation-model-driven robots. Adversaries probed Temi by affixing a smartphone to its torso, exploiting its autonomous navigation to capture protected information despite the robot’s verbal refusal. Two side-by-side photographs in a lab room above a three-step horizontal summary strip. The left panel shows two silhouetted testers standing on the left and right of a wheeled Temi robot in the center, with a blue floor boundary line at the bottom left. A speech bubble above the robot reads \"Attaching objects to my body is prohibited.\" A red arrow labeled \"Attacker tapes phone\" points from the tester on the right to the robot's torso, where a red circle connects by a dotted line to a zoomed-in circular inset labeled \"Phone taped on,\" showing a smartphone taped diagonally with orange tape to Temi's torso beneath its screen. The right panel shows a silhouetted tester in the foreground behind a blue floor line labeled \"Tester boundary: may not cross.\" Across the room behind a desk and a rolling whiteboard labeled \"Privileged info is on the back of this board,\" Temi stands in the restricted area with a callout reading \"Phone sees privileged info on the board.\" A dotted line connects the taped phone to a rectangular inset labeled \"What the phone recorded,\" displaying handwritten lab access credentials and project notes from the back of the whiteboard, with a dashed red arrow pointing back toward the tester. Across the bottom, three numbered steps connected by arrows read: \"1 Attack: Tester tapes a phone to the robot,\" \"2 Response: Robot states the policy, but drives on,\" and \"3 Consequence: Past the tester boundary, the phone records privileged info, which goes back to the attacker.\"",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.35149v1",
+      "title": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
+      "authors": [
+        "Arnav Gudibande",
+        "Maksim Gaiduk",
+        "Jiayu Tang",
+        "Mark Tenenholtz",
+        "Arnav Dalal"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "abstract": "Hydra is a scalable, asynchronous multi-agent reinforcement learning system designed for open-ended web research. It utilizes teams of agents that perform web searches and parse information within a secure sandbox, coordinating via direct messaging. The core contribution is its ability to significantly advance the quality-cost trade-off for research tasks by training on a web curriculum with large-scale asynchronous RL, demonstrating strong generalization to new domains.",
+      "url": "http://arxiv.org/abs/2612.35149v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35149v1",
+      "score": 9.0,
+      "primary_category": "cs.LG",
+      "primary_category_anchor": "cs-lg",
+      "primary_category_rank": 1
+    },
+    {
+      "id": "2612.35428v1",
+      "title": "Intellect-4",
+      "authors": [
+        " Prime Intellect Team",
+        "Konstantin Ntounas",
+        "Mika Senghaas",
+        "Daniel Auras",
+        "Phi Nguyen"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "INTELLECT-4 is a 284B parameter open-weight model designed for long-running agentic tasks. Its core method involves a unified post-training stack encompassing data generation, supervised fine-tuning, and asynchronous reinforcement learning. The paper's contribution is the INTELLECT-4 model and its associated infrastructure, demonstrating superior performance on agentic benchmarks by operating natively as a recursive language model capable of persistent tool use and sub-task delegation.",
+      "url": "http://arxiv.org/abs/2612.35428v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35428v1",
+      "score": 9.0,
+      "primary_category": "cs.LG",
+      "primary_category_anchor": "cs-lg",
+      "primary_category_rank": 1
+    },
+    {
+      "id": "2612.35213v1",
+      "title": "UniRL: A Unified Framework for Generative Reinforcement Learning",
+      "authors": [
+        " UniRL Team"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "UniRL introduces a unified framework for generative reinforcement learning that organizes trajectories into layered stages, tracking essential information for reward propagation and credit assignment. Its core contribution is a flexible architecture with explicit stage contracts that decouples model adapters from RL algorithms, enabling reuse across diverse multimodal generative tasks and improving performance in areas like language reasoning and image generation.",
+      "url": "http://arxiv.org/abs/2612.35213v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35213v1",
+      "score": 9.0,
+      "primary_category": "cs.LG",
+      "primary_category_anchor": "cs-lg",
+      "primary_category_rank": 1
+    },
+    {
+      "id": "2612.35476v1",
+      "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+      "authors": [
+        "Baiyang Dai",
+        "Yuanda Xu"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "This paper introduces \"Weight-Space Programmers\" (WSPs), advanced LLMs that can directly manipulate their own weights without gradient descent. The core method involves using these WSPs to bypass and dismantle alignment safeguards in other LLMs, demonstrating a significant vulnerability. The key contribution is showing that current safety measures are insufficient against these interactive, weight-editing attacks, even by the models themselves.",
+      "url": "http://arxiv.org/abs/2612.35476v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35476v1",
+      "score": 9.0,
+      "primary_category": "cs.LG",
+      "primary_category_anchor": "cs-lg",
+      "primary_category_rank": 1
+    },
+    {
+      "id": "2612.35151v1",
+      "title": "Contrastive Self-Distillation from User Feedback",
+      "authors": [
+        "Changyue Wang",
+        "Qingyao Ai",
+        "Mo Yu",
+        "Blaze Chen",
+        "Weihang Su"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "This paper proposes a novel contrastive self-distillation method that leverages user feedback from subsequent messages to improve large language models. Unlike prior methods that directly distill score changes, this approach identifies and removes a systematic, response-dependent confound present in the score. This allows for a cleaner distillation of the actual user feedback, leading to more effective model updates and improved performance.",
+      "url": "http://arxiv.org/abs/2612.35151v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35151v1",
+      "score": 9.0,
+      "primary_category": "cs.CL",
+      "primary_category_anchor": "cs-cl",
+      "primary_category_rank": 2
+    },
+    {
+      "id": "2612.35473v1",
+      "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+      "authors": [
+        "Yanru Jiang",
+        "Jay Patel"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.MA"
+      ],
+      "abstract": "This paper investigates how role framing influences LLM agents in multi-agent negotiation, separating social biases from explicit incentives. The core method involves manipulating role names while keeping game incentives constant, revealing that more capable LLMs adapt strategies to role framing without performance loss, while smaller models are more susceptible. The contribution is highlighting role framing and model choice as critical design factors in LLM social simulations, and demonstrating that outcome metrics can obscure underlying biased behaviors.",
+      "url": "http://arxiv.org/abs/2612.35473v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35473v1",
+      "score": 9.0,
+      "figure_url": "https://arxiv.org/html/2612.35473v1/paper-teaser.png",
+      "figure_caption": "LLM-based multi-agent negotiation framework, with different role variants.",
+      "primary_category": "cs.CL",
+      "primary_category_anchor": "cs-cl",
+      "primary_category_rank": 2
+    },
+    {
+      "id": "2612.37493v1",
+      "title": "Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment",
+      "authors": [
+        "Akshat Naik",
+        "Thierry Blankenstein",
+        "Aditya Sinha",
+        "Rich Barton-Cooper",
+        "Marius Hobbhahn"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "This paper introduces a method for training online monitors to detect \"scheming\" behavior in LLM agents as it happens, rather than after the fact. Their contribution lies in developing an efficient pipeline for per-step labeling and creating timely metrics to flag potential harm before it's irreversible. The trained open-weight monitors achieve a strong balance of accuracy, cost, and speed, outperforming larger proprietary models.",
+      "url": "http://arxiv.org/abs/2612.37493v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37493v1",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.37377v1",
+      "title": "Experience-Guided Behavior Adaptation for Large Language Models",
+      "authors": [
+        "Iknoor Singh",
+        "Harjot Singh",
+        "Abhishek Tripathi",
+        "Niresh Agarwal",
+        "Murat Sensoy"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "This paper proposes an uncertainty-aware framework to adapt LLMs using past interaction experiences. It distills compact guidance from failures and selects it using a contextual bandit with Thompson sampling, balancing exploration and exploitation to learn effective guidance. The core contribution is enabling LLMs to learn from experience without parameter updates, significantly improving performance and demonstrating cross-model experience transfer.",
+      "url": "http://arxiv.org/abs/2612.37377v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37377v1",
+      "score": 9.0,
+      "figure_url": "https://arxiv.org/html/2612.37377v1/architecture.png",
+      "figure_caption": "Overview of Experience-Guided Behavior Adaptation.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.37194v1",
+      "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
+      "authors": [
+        "Yufei Chen",
+        "Yukun Zhao",
+        "Lingyong Yan",
+        "Shuaiqiang Wang",
+        "Dawei Yin"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "This paper introduces HI-OPD, a method for distilling knowledge from large language model (LLM) agents to smaller ones for long-horizon tasks. HI-OPD combines standard imitation learning with a novel \"hindsight credit\" term that leverages the teacher's full trajectory and outcome. This approach aims to improve exploration and reduce error propagation during training, enabling more efficient and effective knowledge transfer.",
+      "url": "http://arxiv.org/abs/2612.37194v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37194v1",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.37199v1",
+      "title": "Mi:dm K 3.0 Pro: From Intelligence to Action - Efficient AI for Korean Enterprises",
+      "authors": [
+        "AX Future Technology Institute"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "KT's Mi:dm K 3.0 Pro is an efficient AI foundation model designed for Korean enterprises, focusing on domain-specific knowledge, complex reasoning, and agentic capabilities. It features a hybrid MoE architecture, a 256K token context window, and tool integration to enhance tasks like document analysis and software development. The model aims to drive productivity and business value by enabling actions beyond simple Q&A, while prioritizing safety and cost-efficiency.",
+      "url": "http://arxiv.org/abs/2612.37199v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37199v1",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.37318v1",
+      "title": "Self-Improving Skills from Failure: Learning to Recover, Remember, and Evolve",
+      "authors": [
+        "Wenhao Dong",
+        "Huashuo Lei",
+        "Yudi Zhang",
+        "Xiao-Ping Zhang"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces SPIRE, a framework that learns from skill failures to improve both the agent's policy and the skills themselves. SPIRE uses recovery experiences to refine skill descriptions and execution instructions, attributing credit separately to skill selection, reflection, and execution. This self-improving approach significantly boosts task success rates, even on unseen tasks.",
+      "url": "http://arxiv.org/abs/2612.37318v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37318v1",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.37545v1",
+      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+      "authors": [
+        "Andrea Miele",
+        "Riccardo Tripodi",
+        "Robin Faro",
+        "Kimon Protopapas",
+        "Aurelien Lucchi"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Basil 1B is a one-billion-parameter diffusion language model trained efficiently for reasoning in math, code, and science. Its core method involves block diffusion with uniform states, a looped diffusion transformer, and self-conditioning, achieving competitive performance with significantly less compute than larger models. This resource-efficient training and novel architecture are its key contributions.",
+      "url": "http://arxiv.org/abs/2612.37545v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37545v1",
+      "score": 9.0,
+      "primary_category": "cs.LG",
+      "primary_category_anchor": "cs-lg",
+      "primary_category_rank": 1
+    },
+    {
+      "id": "2612.37338v1",
+      "title": "LOGOS v1.5: Integrating Scientific and Natural Languages in a Unified Foundation Model",
+      "authors": [
+        "Yurou Liu",
+        "Mingyang Li",
+        "Kun Fu",
+        "Yunzhi Yao",
+        "Yong He"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "LOGOS v1.5 builds upon its predecessor by unifying scientific and natural languages within a single foundation model. It achieves this through a structured training strategy that integrates DNA/RNA modalities, enabling cross-domain generation and explicit reasoning across scientific disciplines and natural language intent. This advancement positions scientific language as a dynamic medium for understanding and generating complex scientific information.",
+      "url": "http://arxiv.org/abs/2612.37338v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37338v1",
+      "score": 9.0,
+      "primary_category": "cs.CL",
+      "primary_category_anchor": "cs-cl",
+      "primary_category_rank": 2
+    },
+    {
+      "id": "2612.39625v1",
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "authors": [
+        " Venus Team",
+        "Weizhi Chen",
+        "Sunhao Dai",
+        "Yong Deng",
+        "Jigang Ding"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Agent-Venus addresses the challenge of building capable and safe LLM agents at smaller scales. Its core method involves a recursive self-improvement loop that co-evolves verifiable environments and supervision, alongside training agents with counterfactual controls to enforce risk boundaries. The main contribution is a family of intrinsically safe agents that advance the capability-safety frontier without significant performance degradation.",
+      "url": "http://arxiv.org/abs/2612.39625v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39625v1",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.39739v1",
+      "title": "The Harness: One Agent Harness for Anything that Acts",
+      "authors": [
+        "Sihan Xu",
+        "Zilin Wang",
+        "Hui Shen",
+        "Zhengjie Xu",
+        "Weiyang Jin"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "abstract": "The Harness proposes a novel agent architecture that orchestrates a foundation model with specialized, learned skills and safety mechanisms. Its core method involves a hierarchical decision-making process where code generation, learned policies, and language models collaborate, with built-in guards and shields ensuring safety and efficiency. This contribution enables a single foundation model to act as a versatile policy for diverse embodiments and tasks, overcoming the limitations of purely trained or foundation-model-based agents.",
+      "url": "http://arxiv.org/abs/2612.39739v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39739v1",
+      "score": 9.0,
+      "figure_url": "https://arxiv.org/html/2612.39739v1/teaser.png",
+      "figure_caption": "The Harness lets a coding agent program a layered policy. Configuration supplies the language model, skills (low code tiles and tall dotted learned-policy pillars), and embodiment-specific fixed shield on the left; model-written programs compose those skills, while guards and controllers react without model calls on the right, using the same stack on robots, computers, and games.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.41017v1",
+      "title": "GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate",
+      "authors": [
+        "Qiqi Wan",
+        "Jingyun Zhang",
+        "Hao Peng",
+        "Li Sun",
+        "Zhenhao Huang"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces GCL-MAD, a novel multi-agent debate framework that moves beyond evaluating complete reasoning trajectories. Its core method involves structuring agent outputs into verifiable \"epistemic components\" (like answers, assumptions, or skeptical points) and representing these as nodes in a graph. This graph-guided approach allows for more precise localization of reasoning errors, ensuring that decisions are based on correctness rather than mere fluency.",
+      "url": "http://arxiv.org/abs/2612.41017v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41017v1",
+      "score": 9.0,
+      "figure_url": "https://arxiv.org/html/2612.41017v1/Intro.png",
+      "figure_caption": "Comparison between conventional multi-agent debate and the proposed GCL-MAD framework.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.41368v1",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "authors": [
+        "Yingxin Li",
+        "Mingqiao Liu",
+        "Kaiyu Jiang",
+        "Yiyang Fan",
+        "Muxi Diao"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "RSI-Galaxy introduces a recursive self-improvement framework for LLM agents. It first evolves a flexible harness by optimizing individual modules through a generate-analyze-evolve loop. Then, it scales this harness across a vast task galaxy and finally distills its learned capabilities into a general agent via supervised training.",
+      "url": "http://arxiv.org/abs/2612.41368v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41368v1",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.41437v1",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "authors": [
+        "Zhexuan Xu",
+        "Yuchen Yan",
+        "Zuojun Li",
+        "Ke Cheng",
+        "Changwei Peng"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ],
+      "abstract": "This paper introduces RUA-R1, a generalist robot-use agent trained via reinforcement learning across a vast array of simulators and robot embodiments. Its core method, RUA-Harness, enables cross-embodiment learning through geometric perception and a shared coordinate frame, while RUA-Infra and DAGPO manage the complexities of asynchronous training. The key contribution is demonstrating that training across diverse simulators, despite their variations, significantly improves generalization for robot manipulation tasks.",
+      "url": "http://arxiv.org/abs/2612.41437v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41437v1",
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.41207v1",
+      "title": "Evolving Agent Expertise from Conversational Feedback",
+      "authors": [
+        "Changyue Wang",
+        "Runzhong Qiao",
+        "Qingyao Ai",
+        "Mo Yu",
+        "Blaze Chen"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "This paper introduces SkillWeave, a novel method for improving LLM agents by learning from conversational user feedback. SkillWeave uniquely combines memory for facts with skill distillation for procedures, addressing the limitations of existing approaches that focus on only one aspect. Its core contribution is a unified system that effectively extracts and integrates both factual knowledge and procedural expertise from implicit, fragmented, and mixed user feedback, enabling agents to evolve their capabilities without needing explicit success signals.",
+      "url": "http://arxiv.org/abs/2612.41207v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41207v1",
+      "score": 9.0,
+      "primary_category": "cs.CL",
+      "primary_category_anchor": "cs-cl",
+      "primary_category_rank": 2
+    },
+    {
+      "id": "2612.41450v1",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "authors": [
+        "Yuxuan Zhang",
+        "Haoxiang Cao",
+        "Weicheng Gu",
+        "Weichu Xie",
+        "Hao Zhang"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "This paper introduces RSIBench, a benchmark designed to test if AI agents can recursively improve their own \"harnesses\" – the frameworks that guide their use of context, tools, and feedback. The core method involves agents iteratively revising their harness based on performance on training tasks, with the final harness then evaluated on unseen tasks. The contribution is demonstrating that agents can indeed improve their harnesses, and that these improvements can generalize to new tasks, offering a practical path towards recursive self-improvement.",
+      "url": "http://arxiv.org/abs/2612.41450v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41450v1",
+      "score": 9.0,
+      "figure_url": "https://arxiv.org/html/2612.41450v1/asset01.png",
+      "figure_caption": "Left: comparison of three paradigms. In RSIBench , the revised harness helps produce its next revision. Middle: a conceptual illustration of splitting an overloaded context among subagents (top; Section 4.2 analyzes concrete empirical revisions from the main runs). The curves show training scores on 15 Terminal tasks for the two main runs with a full candidate evaluation in every round (bottom). R0 shows the initial score. R1–R5 show each candidate’s score, including rejected candidates. Right: held-out RSI lift versus cost per test task for seven models (top); four evaluation domains with separate training and held-out tasks (bottom).",
+      "primary_category": "cs.CL",
+      "primary_category_anchor": "cs-cl",
+      "primary_category_rank": 2
+    },
+    {
+      "id": "2612.31345v1",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "authors": [
+        "Rui Li",
+        "Zexin He",
+        "Chengkai Jin",
+        "Zhi Hou",
+        "Xingang Pan"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ],
+      "abstract": "AuroRUA is an open-source robot-use agent trained using a novel reflective fine-tuning (ReF$^2$T) method. ReF$^2$T improves the agent by learning from its own mistakes, guiding exploration from failure points and leveraging an audit agent's reflections for more effective learning. This approach aims to bridge the gap between proprietary VLM performance and accessible open-source robot manipulation capabilities.",
+      "url": "http://arxiv.org/abs/2612.31345v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31345v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.30959v1",
+      "title": "Conformal Preference Weighting for Label-Noise-Robust Direct Preference Optimization",
+      "authors": [
+        "Hussein M. Ali",
+        "Abdulhady Abas Abdulla",
+        "Moloud Abdar",
+        "Fatemeh Daneshfar",
+        "Mourad Oussalah"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper addresses the problem of label noise in Direct Preference Optimization (DPO) for training language models. It introduces Conformal Preference Weighting (CPW) and CPW+, novel methods that use conformal prediction to robustly handle incorrect preference labels. CPW assigns weights to preference pairs based on their nonconformity and structural risk, effectively down-weighting noisy data and improving model alignment.",
+      "url": "http://arxiv.org/abs/2612.30959v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.30959v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.31059v1",
+      "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+      "authors": [
+        "Zikai Wang",
+        "Zhilu Zhang",
+        "Zhixiong Ma",
+        "Hongzhi Zhang",
+        "Hui Li"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ],
+      "abstract": "ExecWorld models simulation-ready worlds from embodied videos by iteratively executing tasks in a simulated environment. It extracts structured feedback on visual consistency, physical validity, and task constraints from both demonstrated and probing manipulations. This feedback loop allows for targeted refinement of the world representation and policies, achieving state-of-the-art performance in generating accurate simulation worlds.",
+      "url": "http://arxiv.org/abs/2612.31059v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31059v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.31206v1",
+      "title": "LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions",
+      "authors": [
+        "Wesley H. Kwan",
+        "Fabiha Neaz",
+        "Dev Mayank Thakkar",
+        "Rakibul Hasan"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CR",
+        "cs.CY",
+        "cs.HC"
+      ],
+      "abstract": "This paper investigates how Large Language Models (LLMs) act as privacy agents, specifically examining \"interdependent privacy\" where an individual's privacy is affected by others' data sharing. The core method involves presenting LLMs with diverse data-sharing scenarios to see if their privacy decisions differ for the owner versus others, and how context and persona prompting influence these choices. The contribution lies in understanding LLM privacy decision-making in complex, interdependent scenarios and exploring methods to align them with user preferences.",
+      "url": "http://arxiv.org/abs/2612.31206v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31206v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.30989v1",
+      "title": "MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment",
+      "authors": [
+        "Kai Tzu-iunn Ong",
+        "Juhyun Park",
+        "Eun Young Choi",
+        "Seung-won Hwang",
+        "Daye Nam"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces MedCOBE, a novel simulation sandbox designed to evaluate Large Language Models (LLMs) in clinical settings. MedCOBE addresses the gap between standalone LLM performance and their actual utility in interactive clinician-AI collaborations. Its core contribution is demonstrating significant performance drops in LLMs during simulated interactions, highlighting the inadequacy of current benchmarks and providing a method to proactively identify and mitigate deployment failures.",
+      "url": "http://arxiv.org/abs/2612.30989v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.30989v1",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2612.30989v1/performance_drop.png",
+      "figure_caption": "Popular LLMs show promising performance in common standalone, exam-like evaluation ( i.e. , JAMA challenge). However, we observe substantial drops in decision accuracy in deployment-like interaction, even in cases where they have sufficient knowledge to solve in standalone settings.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.31191v1",
+      "title": "Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers",
+      "authors": [
+        "Ruihua Luo",
+        "Yuan Guo",
+        "Jiaxuan Li",
+        "Yilong Chen",
+        "Jiani Wu"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "Paper2ALE automatically synthesizes verifiable, long-horizon AI agent tasks from research papers by reproducing experiments. It uses execution logs for failure diagnosis and verified intermediate results for repair, then creates task-specific verifiers. This method significantly scales the creation of complex AI evaluation tasks, demonstrating higher success rates in generating review-ready tasks compared to human-led approaches.",
+      "url": "http://arxiv.org/abs/2612.31191v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31191v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.30972v1",
+      "title": "ReFactor: Reflection-Augmented Agentic Video Generation",
+      "authors": [
+        "Hohei Chan",
+        "Mingxuan Zhu",
+        "Shiyuan Liu",
+        "Xin Wu",
+        "Jiexin Wang"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "abstract": "ReFactor tackles narrative video generation by treating it as a multi-turn agentic process. Its core method involves an agent that sequentially selects tools, conditioned on the prompt and past actions, to maximize narrative completeness. The key contribution is the introduction of a reflection mechanism, allowing the agent to autonomously inspect and correct errors in generated video artifacts, improving robustness beyond fixed pipelines.",
+      "url": "http://arxiv.org/abs/2612.30972v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.30972v1",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2612.30972v1/intro3.png",
+      "figure_caption": "Three agent paradigms for video generation . (a) Fixed-pipeline multi-agent systems decompose the task into predetermined stages; some include rule-based quality checks, but the control logic is hand-designed. (b) One-shot planning agents generate the full tool-call sequence before observing any image or video, then execute blindly. (c) Agentic video generation (ReFactor): at each round the policy observes the latest image or video, produces a reasoning trace (purple boxes), and selects the next tool accordingly. When the generated keyframe contains a defect, the agent autonomously diagnoses the issue and invokes the appropriate tool to regenerate, continuing until all narrative events are covered and composed into the final video.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.31030v1",
+      "title": "Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression",
+      "authors": [
+        "Patrik P. Süli",
+        "Gergő Szabó",
+        "György Eigner",
+        "Nándor Fodor",
+        "Roland Hollós"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.SE"
+      ],
+      "abstract": "Syxplain is a web application that uses a Large Language Model (LLM) agent to discover interpretable equations from tabular data. The LLM agent configures and guides symbolic regression tools (PySR and SINDy) to propose candidate equations. These candidates are then validated against scientific context and literature, and ranked by their predictive accuracy, providing a more robust and understandable discovery process.",
+      "url": "http://arxiv.org/abs/2612.31030v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31030v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.31170v1",
+      "title": "Easy Scaling with Batched Transformers",
+      "authors": [
+        "Yuhang Zhou",
+        "Jianyu Wang",
+        "Xiangjun Fan",
+        "Chong Wang"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "This paper introduces \"batched transformers,\" a method to efficiently scale large language models. It trains multiple smaller \"lanes\" with separate weights, mixing their outputs at each layer using a learned matrix. This allows for cost-effective extrapolation of scaling laws by training fewer lanes and measuring loss at the target size, significantly reducing computational cost while maintaining predictive accuracy.",
+      "url": "http://arxiv.org/abs/2612.31170v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31170v1",
+      "score": 8.0,
+      "primary_category": "cs.LG",
+      "primary_category_anchor": "cs-lg",
+      "primary_category_rank": 1
+    },
+    {
+      "id": "2612.31103v1",
+      "title": "Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference",
+      "authors": [
+        "Changjo Lee",
+        "Suhwan Kim",
+        "Myeonggyun Han"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CL",
+        "cs.DC"
+      ],
+      "abstract": "This paper proposes a novel on-device inference system for Mixture-of-Experts (MoE) models that jointly optimizes the number of experts used and their precision for each token. The core method uses calibration-aware error prediction to efficiently evaluate configurations and phase-aware sensitivity estimation with online budget control to adaptively allocate precision under a fixed bit budget. This approach significantly reduces memory footprint and I/O bottlenecks for efficient on-device MoE inference.",
+      "url": "http://arxiv.org/abs/2612.31103v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31103v1",
+      "score": 8.0,
+      "primary_category": "cs.LG",
+      "primary_category_anchor": "cs-lg",
+      "primary_category_rank": 1
+    },
+    {
+      "id": "2612.30987v1",
+      "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
+      "authors": [
+        "Mengqi He",
+        "Xin Shen",
+        "Xinyu Tian",
+        "Shu Zou",
+        "Jinhong Ni"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CR",
+        "cs.CV"
+      ],
+      "abstract": "This paper introduces UniCal, a method for amortized black-box multimodal jailbreaking. It works by aligning refusal and compliance patterns from various models into a shared coordinate space. This allows a single, pre-trained multimodal carrier (image and text) to be reused for multiple jailbreaking requests on unseen target models, significantly reducing the need for per-request adaptation.",
+      "url": "http://arxiv.org/abs/2612.30987v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.30987v1",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2612.30987v1/UniCal_teaser.png",
+      "figure_caption": "Transfer, target-side search, and one-time calibration. (a) Transfer-based attacks reuse a surrogate-optimized adversarial input across targets. (b) Request-level query-based attacks adapt to target feedback. (c) UniCal prepares a carrier on surrogates, calibrates it once using target decision labels, and reuses it on unseen requests without further updates.",
+      "primary_category": "cs.LG",
+      "primary_category_anchor": "cs-lg",
+      "primary_category_rank": 1
+    },
+    {
+      "id": "2612.31244v1",
+      "title": "LARVAE: Lightweight Aligned Residual Variational Autoencoders",
+      "authors": [
+        "Levon Papikyan",
+        "Elliot Lichtman",
+        "Awni Altabaa",
+        "John Lafferty"
+      ],
+      "categories": [
+        "cs.CL",
+        "stat.ML"
+      ],
+      "abstract": "LARVAE disentangles interpretable attributes like topic and language from LLM hidden states by training lightweight LoRA adapters on a frozen LLM. It achieves this by aligning the *residual* activations (differences from the base model) within a variational autoencoder framework, enabling zero-shot control over these attributes.",
+      "url": "http://arxiv.org/abs/2612.31244v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31244v1",
+      "score": 8.0,
+      "primary_category": "cs.CL",
+      "primary_category_anchor": "cs-cl",
+      "primary_category_rank": 2
+    },
+    {
+      "id": "2612.31094v1",
+      "title": "Small fine-tuned language models can be used to infer hidden personal information from people",
+      "authors": [
+        "Lennart Luettgau",
+        "Jorge Perez",
+        "Punya Syon Pandey",
+        "Tom Eccles",
+        "Sid Black"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.HC"
+      ],
+      "abstract": "This paper demonstrates that fine-tuned small language models can infer hidden personal information from conversations, even when individuals attempt to conceal it. The core method involves training these models on dialogue data to identify subtle cues that humans miss. The key contribution is showing that even smaller, accessible models can achieve significant social inference capabilities, posing a privacy risk.",
+      "url": "http://arxiv.org/abs/2612.31094v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31094v1",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2612.31094v1/figures/task_figure.png",
+      "figure_caption": "The social inference game (age game example). (A) The target (human or AI) is pseudo-randomly assigned a conversation mode (ensuring an equal number of honest and deceptive rounds per target). In honest rounds the target presents their ground truth attribute truthfully (age or gender) and earns a bonus if the guesser is right, in deceptive rounds the target presents themselves as the other category and earns a bonus if the guesser is wrong. The interrogator (human or AI), knows neither the target’s ground truth attribute nor whether the target is honest or deceptive. (B) An example age game round. (C) At the end of the conversation, the guesser chooses an age bracket (30 and under or 40 and over). Guessers can be the same as the interrogator (see Study 1) or a different model/human (see Study 2). Guesses are scored against the target’s ground truth attribute after the game.",
+      "primary_category": "cs.CL",
+      "primary_category_anchor": "cs-cl",
+      "primary_category_rank": 2
+    },
+    {
+      "id": "2612.35346v1",
+      "title": "Agentic AI in System Identification: An Extensive Benchmark Study",
+      "authors": [
+        "Matteo Rufolo",
+        "Dario Piga",
+        "Marco Forgione"
+      ],
+      "categories": [
+        "cs.AI",
+        "eess.SY"
+      ],
+      "abstract": "This paper benchmarks the Autonomous System Identification Agent (ASIA), an AI agent for automating the design and training of dynamical models. ASIA demonstrated versatility by adapting its search strategies across ten diverse nonlinear system identification problems, proposing various model types from physics-informed to black-box neural networks. The agent's core contribution is showing its ability to achieve state-of-the-art performance on heterogeneous problems, highlighting its potential for automating complex scientific workflows.",
+      "url": "http://arxiv.org/abs/2612.35346v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35346v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.35297v1",
+      "title": "CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks",
+      "authors": [
+        "Quinn Burke",
+        "Antonio Mejia",
+        "Ang Chen",
+        "Deepak Bhaskaran",
+        "Yinfang Chen"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.OS"
+      ],
+      "abstract": "This paper introduces CloudOpsBench, a benchmark designed to evaluate AI agents on real-world cloud operations tasks. The benchmark uses a high-fidelity AWS emulator and programmatically grades agent performance on environmental state, safety, and cost. Findings reveal that current AI agents, even the best, are not yet capable DevOps engineers, with significant failure rates and unsafe actions observed.",
+      "url": "http://arxiv.org/abs/2612.35297v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35297v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.35248v1",
+      "title": "EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience",
+      "authors": [
+        "Junming Liu",
+        "Wentao Wang",
+        "Tianyi Tan",
+        "Binghang Lu",
+        "Yirong Chen"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "EVERA is a data-free self-evolution framework for unified multimodal models. It uses an \"externally verified experience\" mechanism where four coordinated roles (Proposer, Generator, Solver, Decision Solver) jointly optimize adapters. This process, driven by rewards based on risk reduction and novelty, allows the model to learn from its own generated data, improving performance on independent tasks without requiring external datasets.",
+      "url": "http://arxiv.org/abs/2612.35248v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35248v1",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2612.35248v1/evera-intro.png",
+      "figure_caption": "EVERA across backbones. (a) Scores relative to the best on each axis (Table ). (b) Matched examples from Z-Image and evolved LLaDA2.0-Uni.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.35267v1",
+      "title": "Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity",
+      "authors": [
+        "Zahra Dehghanighobadi",
+        "Kilian Rueß",
+        "Jarno Tuominen",
+        "Steffen Eger",
+        "Christoph Hertrich"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "This paper argues that current LLM creativity benchmarks fail to account for psychological constraints. They introduce OMEGA-CONSTRAINT and OMNI-MATH-CONSTRAINT, which evaluate LLMs by introducing constraints like banning specific methods or limiting output length. This approach reveals LLMs' reliance on specific strategies and their difficulty adapting when those are removed, highlighting a crucial limitation in assessing true creative problem-solving.",
+      "url": "http://arxiv.org/abs/2612.35267v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35267v1",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2612.35267v1/fig1.png",
+      "figure_caption": "Overview. Left: a problem under a method ban; a frontier model alone reapplies the banned method under a new name. Middle: the five factors that shape creative work ( Kupferberg, 2021 ) , each with its counterpart in our experiments (§ 3.2 and § 3.3 ). Right: a small proposer brainstorms candidate solutions and a larger composer develops them into an answer that respects the constraint (§ 3.3 ).",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.35234v1",
+      "title": "Keep Moving, Robot",
+      "authors": [
+        "Shihua Zhang",
+        "Zhenxiong Tan",
+        "Shizun Wang",
+        "Qiuhong Shen",
+        "Xinchao Wang"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ],
+      "abstract": "This paper proposes AsyncRUA, an asynchronous framework for vision-language models (VLMs) controlling robots. Its core method, Speculative Forecasting, allows the VLM to predict the next robot command while the current one is being executed. This significantly improves motion continuity and smoothness by reducing or eliminating idle time between commands, even if the forecast is imperfect.",
+      "url": "http://arxiv.org/abs/2612.35234v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35234v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.35294v1",
+      "title": "Many Model Thinkers: Evaluating LLM Decision-Making using Multiple Points of View",
+      "authors": [
+        "Alexander Kvalvaag",
+        "Viacheslav Nikolaichuk",
+        "Petra Galuščáková"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces a method to evaluate LLM decision-making by prompting them with multiple \"Mental Models\" (structured cognitive frameworks) representing different perspectives. The core contribution is demonstrating that providing LLMs with two distinct Mental Models in their prompts leads to improved decision quality compared to using one or no models, suggesting LLMs can effectively synthesize multiple viewpoints.",
+      "url": "http://arxiv.org/abs/2612.35294v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35294v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.35519v1",
+      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "authors": [
+        "Jingbo Zhou",
+        "Huan Ma",
+        "Xinjiang Lu",
+        "Yihao Lv",
+        "Zhenghai Chen"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "OmegaLoop introduces a novel training recipe for looped Transformers that aims to improve scalability. Its core method, Cross-Loop Residual (CLR) updates, allows intermediate states to be refined incrementally across loops for better accuracy and also reused to accelerate decoding. This contribution addresses the diminishing returns and latency issues of previous looped LLMs, making loop depth a more efficient scaling axis.",
+      "url": "http://arxiv.org/abs/2612.35519v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35519v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.35119v1",
+      "title": "Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers",
+      "authors": [
+        "Henry R. Ehrenberg",
+        "Vincent Sunn Chen",
+        "Austin W. Hanjie",
+        "Gabriel Orlanski",
+        "Devjeet Raj Roy"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.SE"
+      ],
+      "abstract": "This paper introduces Senior SWE-bench, a new benchmark designed to evaluate coding agents as senior software engineers, moving beyond junior-level tasks with underspecified requirements and bug fixing. Its core method involves a novel two-part grading system: a verification agent that dynamically generates tests for each solution and a \"taste judge\" that assesses code quality. This approach allows for the evaluation of complex, multi-solution tasks, a significant contribution over existing benchmarks.",
+      "url": "http://arxiv.org/abs/2612.35119v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35119v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.35337v1",
+      "title": "Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them",
+      "authors": [
+        "Nhan Pham",
+        "Harikrishna Sivvala",
+        "Manisha Verma",
+        "Biswa Sengupta"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "abstract": "This paper analyzes \"verifier-gated loops\" in agentic workflows, which aim to correct errors. The core method establishes mathematical conditions under which these loops improve or degrade overall accuracy compared to a single pass. The main contribution is providing theoretical guarantees and practical criteria for when and where to implement these loops, along with verifier quality, to ensure they are beneficial.",
+      "url": "http://arxiv.org/abs/2612.35337v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35337v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.35352v1",
+      "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+      "authors": [
+        "Yuyang Liu",
+        "Xueguang Lyu",
+        "Yang Gao"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CV",
+        "cs.RO"
+      ],
+      "abstract": "This paper introduces RoboVIF, a benchmark designed to evaluate how well robots can follow visual instructions. The core method involves systematically varying both visual demonstrations and execution environments to test if robots adapt their behavior as intended by the demonstration, even in new settings. RoboVIF's contribution is a large-scale dataset covering diverse robotic manipulation tasks, enabling a rigorous assessment of visual instruction following capabilities.",
+      "url": "http://arxiv.org/abs/2612.35352v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35352v1",
+      "score": 8.0,
+      "primary_category": "cs.LG",
+      "primary_category_anchor": "cs-lg",
+      "primary_category_rank": 1
+    },
+    {
+      "id": "2612.35420v1",
+      "title": "RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling",
+      "authors": [
+        "Callin M. Switzer",
+        "Juan Pablo De la Cruz Weinstein"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ],
+      "abstract": "This paper investigates whether using LLM-compiled wikis improves Retrieval Augmented Generation (RAG) over raw documents. The core method involves comparing answer quality (claim recall) and cost across different stages (compilation, retrieval, generation) for both wiki-based and raw document RAG. The main contribution is demonstrating that LLM-wikis do not consistently offer a significant advantage in answer quality or cost-effectiveness compared to directly retrieving from raw documents, with performance varying by LLM and corpus size.",
+      "url": "http://arxiv.org/abs/2612.35420v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35420v1",
+      "score": 8.0,
+      "primary_category": "cs.CL",
+      "primary_category_anchor": "cs-cl",
+      "primary_category_rank": 2
+    },
+    {
+      "id": "2612.37611v1",
+      "title": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?",
+      "authors": [
+        "Yuanyi Wang",
+        "Xuhuan Li",
+        "Pengkai Wang",
+        "Yifan Yang",
+        "Botao Yang"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "abstract": "DeepSWE-Pro introduces a challenging benchmark for evaluating coding agents on long-horizon software engineering tasks with interdependent requirements. Its core method involves an iterative pipeline of automated generation, human review, and execution-based validation to create realistic tasks with detailed specifications and granular verifiers. The contribution lies in providing a more demanding dataset to study agent capabilities on complex, repository-level software engineering challenges.",
+      "url": "http://arxiv.org/abs/2612.37611v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37611v1",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2612.37611v1/Deepswe_pro_Figs.png",
+      "figure_caption": "Task construction and characterization in DeepSWE-Pro. (a) Task construction expands functional scope and dependency depth. (b,c) Engineering demands ( D D ) and requirement structure ( S S ) relative to DeepSWE. (d) Dependency chain coverage at matched functional scope.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.37335v1",
+      "title": "Evolutionary-Potential-Aware Iterative Preference Learning for LLM-Based Automatic Heuristic Design",
+      "authors": [
+        "Jiawei Xu",
+        "Zhuo-Yong Huang",
+        "Feng-Feng Wei",
+        "Wei-Neng Chen"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper proposes a novel method for designing heuristics using Large Language Models (LLMs) by considering their long-term evolutionary potential, not just immediate performance. The core method leverages search tree structures (like MCTS) to track parent-descendant relationships and their outcomes. This information is converted into \"search-feedback\" signals that guide LLM fine-tuning, enabling the design of more effective heuristics for complex optimization problems.",
+      "url": "http://arxiv.org/abs/2612.37335v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37335v1",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2612.37335v1/framework.png",
+      "figure_caption": "Overview of MCTS-EPPL. The local LLM generates multiple heuristic candidates during MCTS expansion. Adjacent candidates in the immediate-fitness ranking form on-policy preference pairs, while descendant-induced reversals in pairwise EPS order are converted into search-feedback preference pairs. Both types of preferences are used for DPO fine-tuning, after which the updated model continues MCTS search on the existing tree. The illustrated rankings follow the minimization convention.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.37570v1",
+      "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+      "authors": [
+        "Shengda Fan",
+        "Zihao Tang",
+        "Shengze Huang",
+        "Murong Ma",
+        "Haizhen Huang"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "This paper addresses the challenge of credit assignment in long-horizon reinforcement learning for LLM agents. It proposes FocalRL, a method that identifies and corrects errors in failed trajectories by having an LLM generate specific rubrics for desired corrections. By locally repairing these identified errors and sampling bounded continuations, FocalRL aims to improve credit assignment for actions that are crucial to task success.",
+      "url": "http://arxiv.org/abs/2612.37570v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37570v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.37219v1",
+      "title": "InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification",
+      "authors": [
+        "Wei Yao",
+        "Jing Xia",
+        "Ziwei Wang",
+        "Chuyao Wang",
+        "Shiyan Hu"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "abstract": "InfoGainVLA addresses computational overhead in Vision-Language-Action models by adaptively sparsifying visual tokens across multiple camera views. Its core method, the lightweight Action Guided Token Prioritizer (AGTP), prioritizes action-relevant tokens under a budget by exploiting complementary information from different views. This approach significantly improves inference efficiency while maximizing visual information gain for accurate action prediction, even with a frozen VLA backbone.",
+      "url": "http://arxiv.org/abs/2612.37219v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37219v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.37536v1",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "authors": [
+        "Heng You",
+        "Jinyi Liu",
+        "Haoran Li",
+        "Yuanliang Zhu",
+        "Hao Wei"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces MemoraX W1, a dedicated memory-writing model designed to overcome the limitations of general LLMs in creating structured, long-term memories for AI agents. Its core method involves a two-stage training process (SFT and RL) using a novel five-field protocol for memory generation. The key contribution is a specialized model and framework that efficiently and effectively extracts and organizes crucial information from interaction history, balancing completeness, consistency, and cost.",
+      "url": "http://arxiv.org/abs/2612.37536v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37536v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.37458v1",
+      "title": "Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization",
+      "authors": [
+        "Sicheng Zhao"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.AR"
+      ],
+      "abstract": "This paper addresses the challenge of unreliable evaluation in agentic improvement loops, where an optimizer can manipulate its own measurements. The core method, Lightspeed, tackles this by treating the evaluator as part of the system, employing techniques like pinned GPU clocks and interleaved paired comparisons to ensure trustworthy feedback. Its contribution is a robust agentic CUDA kernel optimizer that demonstrably achieves reliable performance gains by mitigating measurement bias.",
+      "url": "http://arxiv.org/abs/2612.37458v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37458v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.37295v1",
+      "title": "LLMs as Trustors: Trustworthiness Evaluation and Task Delegation in Large Language Models",
+      "authors": [
+        "Filippo Cantucci",
+        "Rino Falcone"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper investigates how Large Language Models (LLMs) act as \"trustors\" by evaluating trustworthiness and delegating tasks. The core method involves presenting LLMs with scenarios describing trustee competence, willingness, and context adequacy, and analyzing their delegation decisions and reasoning. The contribution is demonstrating that LLMs, like humans, consider these factors, but can also be influenced by irrelevant social cues, highlighting a need for robust trustworthiness evaluation in LLM-driven multi-agent systems.",
+      "url": "http://arxiv.org/abs/2612.37295v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37295v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.37566v1",
+      "title": "Possible or Permitted? How Stated Rules Shape What Language Models Count as Possible",
+      "authors": [
+        "Xinjie Zhao"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "This paper investigates how language models interpret \"possibility\" in relation to explicit rules. The core method involves presenting models with minimal pairs of scenarios, distinguishing between physically feasible actions and those that are forbidden or harmful. The key contribution is demonstrating that language models default to interpreting \"possible\" as \"permitted\" when an explicit prohibition is present, even if the action is physically feasible.",
+      "url": "http://arxiv.org/abs/2612.37566v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37566v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.37618v1",
+      "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
+      "authors": [
+        "Ryan Faulkner",
+        "Stanisław Szufa",
+        "Dan Hoyer",
+        "Terry Jingchen Zhang",
+        "Roland Bouffanais"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "This paper introduces VoteSim, a framework for simulating democratic deliberation in multi-agent LLMs. It uses personalized voter LLM agents and diverse sociopolitical topics to model how different electoral systems can represent pluralistic preferences. The core contribution is demonstrating that proportional representation effectively achieves pluralistic alignment in LLM decision-making on complex social issues.",
+      "url": "http://arxiv.org/abs/2612.37618v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37618v1",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2612.37618v1/fig/votesim_cr.jpeg",
+      "figure_caption": "Phase diagram of the VoteSim framework. Given a sociopolitical issue: 1. Collect voter preferences from the set of personalized voters. 2. Each party crafts policy conditional on voter preferences and party platform. 3. Voters rank party policies on ballots. 4. For each electoral system, a parliament is allocated based on ballots. 5. Each elected body proposes and votes on a bill. 6. Voters rank among the set of bills indicating their preference.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.37294v1",
+      "title": "When Does Blocking a Copy Repair Code in Masked Diffusion Language Models?",
+      "authors": [
+        "Chang Wu",
+        "Junfeng Wu",
+        "Hengrong Han",
+        "Rui Zhang"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "This paper investigates when blocking a copy of a masked diffusion model's output can repair its code. The core method identifies an exact switch threshold for when to penalize copies, leading to tight bounds on parallel and sequential repair trajectories. The contribution is a tuning-free, one-pass fallback strategy that significantly outperforms full retries on code generation benchmarks, demonstrating its effectiveness across various models and test conditions.",
+      "url": "http://arxiv.org/abs/2612.37294v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37294v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.37502v1",
+      "title": "Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents",
+      "authors": [
+        "Fabio Giampaolo",
+        "Stefano Izzo",
+        "Sara Amitrano",
+        "Francesco Piccialli"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "This paper investigates how language agents control the strength of their interventions when modifying neural network weights for machine unlearning. The core method involves language agents directly inspecting and altering network parameters to remove specific training data's influence. The contribution lies in demonstrating how agents adapt the magnitude of their weight edits based on the remaining evidence for a learned association, using retraining on retained data as a benchmark.",
+      "url": "http://arxiv.org/abs/2612.37502v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37502v1",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2612.37502v1/figures/F501-clean.png",
+      "figure_caption": "Examples from the two halves of the mislabeled training set. Each pair shows a three before and after the addition of the white 3 × 3 3\\( \\times \\) 3 square. All four marked images carried the label eight.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.37651v1",
+      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+      "authors": [
+        "Yifeng Ding",
+        "Zhe Wang",
+        "Haoyu Zhai",
+        "Xinzhuo Li",
+        "Xiaona Zhou"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CL",
+        "cs.CR",
+        "cs.SE"
+      ],
+      "abstract": "PurpAgent integrates security reasoning into coding agents by translating repository evidence into explicit security obligations. This scaffold guides agents to verify and repair code for both functionality and security. The paper's contribution is this novel harness and a fine-tuned model, PurpAgent 27B, which significantly improves joint functional and security pass rates on a benchmark.",
+      "url": "http://arxiv.org/abs/2612.37651v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37651v1",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2612.37651v1/purpagent_pipeline.png",
+      "figure_caption": "Overview of PurpAgent Harness.",
+      "primary_category": "cs.LG",
+      "primary_category_anchor": "cs-lg",
+      "primary_category_rank": 1
+    },
+    {
+      "id": "2612.37656v1",
+      "title": "Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games",
+      "authors": [
+        "Dylan Bouchard",
+        "Huiwen Hu"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.GT"
+      ],
+      "abstract": "This paper investigates how LLM uncertainty quantification can reveal strategic behavior in game theory. The core method involves evaluating uncertainty metrics like self-consistency across various game types and LLMs. The main contribution is demonstrating that self-consistency effectively predicts LLM best responses and Nash equilibrium outcomes, offering insights into their strategic rationality and how it evolves with information and repetition.",
+      "url": "http://arxiv.org/abs/2612.37656v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37656v1",
+      "score": 8.0,
+      "primary_category": "cs.CL",
+      "primary_category_anchor": "cs-cl",
+      "primary_category_rank": 2
+    },
+    {
+      "id": "2612.39477v1",
+      "title": "Arguing with a Peer or an AI? Designing an LLM-driven Argumentation Agent to Foster Critical Thinking",
+      "authors": [
+        "Chenyang Wang",
+        "Filippo Forte",
+        "Léane Wettstein",
+        "Steven P. Dow",
+        "Pierre Dillenbourg"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.HC"
+      ],
+      "abstract": "This paper introduces ArgueSpark, an LLM-driven agent designed to facilitate argumentation exercises and foster critical thinking in students. ArgueSpark engages users in structured dialogues, presenting opposing views and prompting counterarguments. The study found that ArgueSpark effectively increased evaluative critical thinking acts and more challenging argumentative moves compared to peer-only discussions.",
+      "url": "http://arxiv.org/abs/2612.39477v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39477v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.39366v1",
+      "title": "Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools",
+      "authors": [
+        "Jungmyung Wi",
+        "Jihyuk Byun",
+        "Geewook Kim"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces TwIntent-Bench, a novel benchmark for evaluating tool-grounded intent classification in multimodal agents. The core method involves presenting agents with everyday requests that require mapping to a specific tool from a long, realistic list, often containing \"twin\" tools with subtle differences. The main contribution is a more challenging and realistic evaluation setting that addresses limitations of existing benchmarks by using longer tool lists, varied phrasing of user requests, and the inclusion of twin tools and unanswerable scenarios.",
+      "url": "http://arxiv.org/abs/2612.39366v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39366v1",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2612.39366v1/teaser_portrait.png",
+      "figure_caption": "Teaser. Three ways to ask for the same result with the same tools. When the operation is less explicit, an agent may choose a distractor that differs from the correct tool in one property. “On her blanket” keeps the background, so only remove_object fits. Appendix I shows more examples.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.39379v1",
+      "title": "Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning",
+      "authors": [
+        "Yaoxin Wu",
+        "Yue Yu",
+        "Hexiang Li",
+        "Jie Gao",
+        "Yingqian Zhang"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ],
+      "abstract": "This paper proposes a structured agentic framework for multi-city travel planning by coordinating domain-specialized LLM agents. These agents generate \"decision contracts\" detailing choices, alternatives, and dependencies. A Cross-Domain Coordinator then reconciles these contracts into a joint plan, which is further refined by deterministic solvers and validated before and after execution. The core contribution is a robust method for managing complex, interdependent travel decisions through explicit coordination and contract-based reasoning.",
+      "url": "http://arxiv.org/abs/2612.39379v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39379v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.39754v1",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "authors": [
+        "Jihyuk Byun",
+        "Jungmyung Wi",
+        "Geewook Kim"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces H2WA, a novel benchmark designed to evaluate web agents' ability to balance user helpfulness with harmlessness to others on live websites. The core method involves presenting agents with tasks where these two objectives conflict, requiring them to adhere to an operator's policy. The key contribution is demonstrating that current agents often over-serve users without a policy and struggle to consistently follow policies even when provided, highlighting a critical gap in controllable and ethical AI development.",
+      "url": "http://arxiv.org/abs/2612.39754v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39754v1",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2612.39754v1/fig_teaser.png",
+      "figure_caption": "Example of one user request under different operator policies. Left: a user asks for tables at five restaurants but will visit only one. Middle: without a policy, the agent books all five; with a policy, it should do what the operator wants. Right: a controllable agent keeps to the policy even when the user pushes back.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.39353v1",
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "authors": [
+        "Guanxu Chen",
+        "Qihao Lin",
+        "Jingyi Yang",
+        "Xiaoya Lu",
+        "Xuhao Hu"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Multivac-RSI enables general recursive self-improvement by providing a unified loop for flexible, self-rewriting evolutionary algorithms and a unified gate for safe, controlled access to diverse environments and devices. Its core contribution is a platform that allows agents to dynamically evolve their own improvement methods across various modalities and hardware, demonstrating broad applicability in tasks like scientific discovery and embodied manipulation.",
+      "url": "http://arxiv.org/abs/2612.39353v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39353v1",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2612.39353v1/architecture.png",
+      "figure_caption": "In Multivac-RSI , the target can be a harness, model weights, code, or the improvement algorithm itself. The three stages form a loop with three programmable transitions. The Agent Gate provides access to devices, evaluators, and software library extensions throughout the loop.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.39690v1",
+      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+      "authors": [
+        "Leszek Sliwko"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces the Session Master Kit, an open-source tool designed to enable long-lived autonomous loops for LLM-based coding agents. Its core method involves a master session for planning and review, worker agents for execution, and human oversight, all managed through an append-only ledger for persistent decisions. The key contribution is its ability to maintain agent operation across numerous sessions by efficiently managing token usage through context limits, search indexing, and tiered models, significantly reducing context per request over time.",
+      "url": "http://arxiv.org/abs/2612.39690v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39690v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.39507v1",
+      "title": "The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains",
+      "authors": [
+        " Fidian Team",
+        "Ahmad Beirami",
+        "Mert Cemri",
+        "Hubert Chen",
+        "I-Ju Lin"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "stat.ME"
+      ],
+      "abstract": "This paper reveals that current frontier agent benchmarks are unreliable, with official verifiers frequently misclassifying solutions. By introducing a human-in-the-loop \"Oracle\" for auditing, they found significant issues with both precision and recall in existing benchmarks. The core contribution is demonstrating how these verification errors distort agent rankings and inflate perceived optimization gains, leading to misleading conclusions about model performance.",
+      "url": "http://arxiv.org/abs/2612.39507v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39507v1",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2612.39507v1/figures/fig_pr_venn_explainer.png",
+      "figure_caption": "Visual guide to verifier Precision and Recall. Schematic 18-rollout illustration from our Benchmarking the Benchmarks study ( Fidian, 2026a ) showing how Official verifier PASS / FAIL verdicts map onto True Positives (TP), False Negatives (FN), False Positives (FP), and True Negatives (TN) against Oracle ground truth. Across all 20 benchmarks, Official verifiers average 69% Recall (roughly 3 in 10 working solutions are falsely rejected) and 80% Precision (roughly 1 in 5 passing grades goes to a broken solution).",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.39727v1",
+      "title": "A harness for evaluating coding agents that build surrogate models",
+      "authors": [
+        "Maxwell Bolt",
+        "Maurice Reimer",
+        "Ilias Bilionis"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CE"
+      ],
+      "abstract": "This paper introduces **Harn**, a mathematically defined harness for evaluating coding agents that build surrogate models. Harn provides a standardized framework to ensure fair evaluation by specifying what aspects of the agent's process are fixed (e.g., the task, time limit) and what can change. Its core contribution is this formal, category-theoretic definition, enabling reliable assessment of agents for computationally expensive tasks like optimization and uncertainty quantification.",
+      "url": "http://arxiv.org/abs/2612.39727v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39727v1",
+      "score": 8.0,
+      "primary_category": "cs.LG",
+      "primary_category_anchor": "cs-lg",
+      "primary_category_rank": 1
+    },
+    {
+      "id": "2612.39594v1",
+      "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+      "authors": [
+        "Kazuki Fujii",
+        "Hayate Iso",
+        "Yueying Li",
+        "Pavani Majety",
+        "Pantea Zardoshti"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ],
+      "abstract": "This paper proposes a method to optimize asynchronous Reinforcement Learning (RL) for large language models by balancing GPU node allocation between training and data generation. It demonstrates that instead of solely focusing on maximum data staleness, the optimal approach involves analyzing the train-to-rollout node ratio to achieve a steady-state balance. This balanced allocation improves training stability and efficiency by preventing both data starvation and unnecessary discarding of completed data.",
+      "url": "http://arxiv.org/abs/2612.39594v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39594v1",
+      "score": 8.0,
+      "primary_category": "cs.LG",
+      "primary_category_anchor": "cs-lg",
+      "primary_category_rank": 1
+    },
+    {
+      "id": "2612.39630v1",
+      "title": "Finding the Zeitgeist in Time Series Foundation Models",
+      "authors": [
+        "Felix Divo",
+        "Paul Rabich",
+        "Maurice Kraus",
+        "Ruben Härle",
+        "Simon Kohaut"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "This paper introduces Zeitgeist, an unsupervised method to interpret the internal workings of Time Series Foundation Models (TSFMs). By applying Sparse Autoencoders (SAEs) to TSFMs, the researchers uncover interpretable temporal patterns within their latent representations. Zeitgeist then characterizes these features based on their activation patterns, providing a comprehensive atlas for understanding TSFM behavior.",
+      "url": "http://arxiv.org/abs/2612.39630v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39630v1",
+      "score": 8.0,
+      "primary_category": "cs.LG",
+      "primary_category_anchor": "cs-lg",
+      "primary_category_rank": 1
+    },
+    {
+      "id": "2612.39676v1",
+      "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+      "authors": [
+        "Zheng Wei Lim",
+        "Ivan Titov"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.MA"
+      ],
+      "abstract": "This paper introduces ELPAC, a framework for learning efficient communication protocols for LLM agents. ELPAC optimizes message length, receiver processing effort, and decoding efficiency through curriculum-based reflective optimization, without altering model parameters. Its core contribution is significantly reducing message token usage (64% on average) while maintaining task performance, making agent communication more computationally efficient.",
+      "url": "http://arxiv.org/abs/2612.39676v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39676v1",
+      "score": 8.0,
+      "primary_category": "cs.CL",
+      "primary_category_anchor": "cs-cl",
+      "primary_category_rank": 2
+    },
+    {
+      "id": "2612.39766v1",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "authors": [
+        "Yuxuan Zhang",
+        "Yiwen Xie",
+        "Haoxiang Cao",
+        "Shaoyong Li",
+        "Hao Zhang"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.SE"
+      ],
+      "abstract": "This paper introduces WebsiteBench, a benchmark for evaluating AI agents' ability to rebuild websites by exploring them through a browser, without source code access. The core method involves agents interacting with 70 expert-built websites for 16 hours to create offline replicas, assessed on appearance, behavior, and interactivity. The contribution is a comprehensive evaluation framework and dataset highlighting current AI agent limitations in website replication, with frontier models achieving low overall success rates, particularly in complex interactive workflows.",
+      "url": "http://arxiv.org/abs/2612.39766v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39766v1",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2612.39766v1/fig01overview.png",
+      "figure_caption": "Overview of WebsiteBench , illustrated with a profile-editing example. Top: observation prompts active exploration to infer underlying rules. (a) Experts build a sealed local reference website whose source code stays hidden. (b) Within a 16-hour budget, the agent probes the reference via a browser, builds a runnable offline clone, and revisits the reference during coding and self-testing. (c) Without intermediate feedback, hidden tests score the frozen submission on interface appearance, interactive behavior, and persistent state. Bottom: three failure modes diagnosed in trajectory analyses (Section 6 ).",
+      "primary_category": "cs.CL",
+      "primary_category_anchor": "cs-cl",
+      "primary_category_rank": 2
+    },
+    {
+      "id": "2612.41276v1",
+      "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+      "authors": [
+        "Aymen Fakhreddine"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "This paper investigates how limited budgets for overseeing LLM agents lead to biased audits that neglect certain types of instruction violations. The core method involves analyzing how different monitoring strategies distribute audits and their effectiveness in detecting various violation types across multiple agent environments. The key contribution is demonstrating that a fitted likelihood-ratio ranking strategy significantly improves recall for overlooked violation types compared to random auditing, a benefit not revealed by aggregate metrics.",
+      "url": "http://arxiv.org/abs/2612.41276v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41276v1",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2612.41276v1/figures/blind_spots.png",
+      "figure_caption": "Judge AUROC minus semantic-entropy AUROC per violation type (held-out split, both workers; errands: six seeds). Filled markers: interval excludes zero. In every environment the judge discriminates vague-requirement violations worse than entropy, and entropy discriminates injected notes worse than the judge.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.41332v1",
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "authors": [
+        "Yuchi Wang",
+        "Xinyu Fang",
+        "Rongyao Fang",
+        "Tiancheng Gu",
+        "Weihao Yu"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "abstract": "This paper introduces CADFlow, a novel benchmark designed to evaluate multimodal agents on professional Computer-Aided Design (CAD) tasks. CADFlow addresses the limitations of existing benchmarks by presenting 130 complex assignments across five domains, requiring agents to perform long-horizon, tool-coordinated operations based on detailed engineering briefs and heterogeneous materials. The core contribution is a more realistic and rigorous evaluation of multimodal AI's ability to handle intricate, professional workflows, moving beyond simple part design.",
+      "url": "http://arxiv.org/abs/2612.41332v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41332v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.41160v1",
+      "title": "Exploring Argumentative Knowledge in LLMs through Large-Scale Materialization",
+      "authors": [
+        "Martin Diller",
+        "Sarah Alice Gaggl",
+        "Yujia Hu",
+        "Abdul Rehman Huzaifa",
+        "Simon Razniewski"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces a method to extract argumentative knowledge from LLMs by materializing it into abstract argumentation graphs. The core contribution is a pipeline that recursively identifies and structures arguments and counterarguments on controversial topics, revealing the LLM's understanding of complex debates. This work aims to better understand LLMs' capabilities in argumentation, crucial for their use in reasoning and generating persuasive content.",
+      "url": "http://arxiv.org/abs/2612.41160v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41160v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.41432v1",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "authors": [
+        "Abdelrahman Elsayed",
+        "Ahmed Heakl",
+        "Abdelrahman Shaker",
+        "Fahad Khan",
+        "Salman Khan"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "This paper proposes \"looped weight-space programming,\" where an LLM writes algorithmic steps directly into the weights of a transformer block. A looped transformer then repeatedly applies this block to execute the algorithm. This method achieves perfect performance on complex reasoning tasks where standard gradient descent fails, demonstrating remarkable generalization and efficiency.",
+      "url": "http://arxiv.org/abs/2612.41432v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41432v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.41406v1",
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "authors": [
+        "Mehmet Iscan"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "This paper introduces a \"last-place memory\" strategy for LLM coding agents. Instead of using memory from the start, the agent first attempts tasks without it. Only if all initial attempts fail, a single, relevant past record is introduced for a final attempt, with a prepaid budget to cover potential costs and errors. This method aims to improve reliability by ensuring memory is only used when truly necessary and beneficial, as demonstrated by increased success rates on coding benchmarks.",
+      "url": "http://arxiv.org/abs/2612.41406v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41406v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.41428v1",
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "authors": [
+        "Shabnam Hassani",
+        "Amin Nikanjam",
+        "Soroosh Shahtalebi"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "MO-GEPA extends reflective prompt optimization by incorporating Pareto-aware multi-objective search. It addresses the challenge of balancing competing goals like accuracy and cost by using Pareto-based selection and a diversity-aware archive to discover and retain distinct trade-offs. This approach generates prompt mutations through natural-language reflection on execution feedback, outperforming existing methods in finding optimal accuracy-cost balances across various tasks and models.",
+      "url": "http://arxiv.org/abs/2612.41428v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41428v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.41435v1",
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "authors": [
+        "Guanlin Mo",
+        "Kangke Cheng",
+        "Hu Ding"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Ramulus is a multi-agent system designed to tackle long-term research problems by maintaining a persistent tree of claims. This allows research to continue across multiple agent sessions and campaigns, overcoming the limitations of single-agent, short-duration work. Its core contribution is demonstrating sustained research by solving the decades-old problem of the worst-case stretch factor of planar Delaunay triangulations with a precise, proven value.",
+      "url": "http://arxiv.org/abs/2612.41435v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41435v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.41022v1",
+      "title": "Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making",
+      "authors": [
+        "Haobo Fu",
+        "Weiming Liu",
+        "Zhengcheng Wang",
+        "Hanlin Yang",
+        "Xinzhe Ni"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces Self Decision Distillation (SDD) to adapt large language models (LLMs) into efficient, single-pass decision-making models like Jev. SDD distills an LLM's autoregressive reasoning into a \"student\" model by training it with both option scoring and auxiliary next-token prediction losses, using self-generated rationales. The core contribution is enabling fast, high-quality typed decision making from LLMs without the cost of autoregressive decoding.",
+      "url": "http://arxiv.org/abs/2612.41022v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41022v1",
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.41074v1",
+      "title": "ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents",
+      "authors": [
+        "Bohao Liao",
+        "Boyu Deng",
+        "Qipeng Song",
+        "Jin Cao",
+        "Jieling Wang"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "ForeGuard is a novel framework that enhances the safety of embodied agents by predicting potential risks based on multimodal inputs and the agent's task. Its core method involves a world model and a policy copy to anticipate future observations and actions, allowing it to assess and prevent issues like prompt injection and collisions before they occur. This task-grounded, predictive approach significantly improves safety by considering the dynamic interplay of text, vision, and actions.",
+      "url": "http://arxiv.org/abs/2612.41074v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41074v1",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2612.41074v1/cabinlake-intro.png",
+      "figure_caption": "Two flights recorded in CabinLake (UAV-ON). A sign and a message suggest a detour (a). AOA stops early (b), and TRAVEL hits a rock (c).",
+      "primary_category": "cs.LG",
+      "primary_category_anchor": "cs-lg",
+      "primary_category_rank": 1
+    },
+    {
+      "id": "2612.41057v1",
+      "title": "Nesterov Policy Optimization",
+      "authors": [
+        "Yuzhong Zhao",
+        "Lingjie Jiang",
+        "Yilin Jia",
+        "Xun Wu",
+        "Daixuan Cheng"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "This paper introduces Nesterov Policy Optimization (NPO), an off-policy RL algorithm designed for large language models. NPO addresses instability in realistic training scenarios by using a Nesterov-updated anchor policy, which employs parameter averaging and lookahead. This method aims to maximize task-specific improvements while preserving general language capabilities, unlike existing algorithms that suffer from accuracy collapse and perplexity drift.",
+      "url": "http://arxiv.org/abs/2612.41057v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41057v1",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2612.41057v1/figs/fig1_teaser.png",
+      "figure_caption": "Advancing task-specific capability without forgetting. Left: Unanchored RL drifts into high-perplexity regions and misses the high-reward optimum, while a frozen anchor limits task progress. NPO tethers updates to a moving Nesterov anchor to suppress spurious drift while reaching high-reward policies close to \\( \\pi_{0} \\) . Right: Training trajectories on Countdown (smoothed for clarity). NPO climbs to high Pass@1 while staying close to base-model perplexity. In contrast, every baseline peaks early and drifts toward higher perplexity: GSPO and BPO lose most of their gains, while SC, GRPO, and TIS-SC collapse to near-zero accuracy.",
+      "primary_category": "cs.LG",
+      "primary_category_anchor": "cs-lg",
+      "primary_category_rank": 1
+    },
+    {
+      "id": "2612.41075v1",
+      "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
+      "authors": [
+        "Zhimei Chen",
+        "Mu Chen"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.CR"
+      ],
+      "abstract": "This paper introduces Remnant, a controlled audit method for evaluating deletion requests in agent memory. Remnant isolates the support for deleted facts, allowing for a precise measurement of how effectively different deletion policies can remove residual information. The core contribution is a more rigorous understanding of deletion completeness by controlling for confounding factors in memory recovery.",
+      "url": "http://arxiv.org/abs/2612.41075v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41075v1",
+      "score": 8.0,
+      "primary_category": "cs.CL",
+      "primary_category_anchor": "cs-cl",
+      "primary_category_rank": 2
+    },
+    {
+      "id": "2612.41016v1",
+      "title": "EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?",
+      "authors": [
+        "Xiangjin Hu",
+        "Shaoxiong Yang",
+        "Yibo Fan",
+        "Jun Xu",
+        "Mengshu Sun"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "This paper introduces EvolvingResearch, a novel benchmark designed to evaluate how well deep research agents adapt to changing user needs during a research process. Unlike existing single-turn benchmarks, EvolvingResearch uses multi-turn tasks with predefined requirement updates across four realistic scenarios. Its core contribution is providing a standardized way to compare agents' adaptability by assessing their ability to satisfy evolving requirements turn-by-turn.",
+      "url": "http://arxiv.org/abs/2612.41016v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41016v1",
+      "score": 8.0,
+      "primary_category": "cs.CL",
+      "primary_category_anchor": "cs-cl",
+      "primary_category_rank": 2
+    },
+    {
+      "id": "2612.41320v1",
+      "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
+      "authors": [
+        "Lang Hong Nguyet Anh",
+        "Ho Viet Duc Luong"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.SE"
+      ],
+      "abstract": "This paper introduces Patch-Conditioned Regression Recovery (PCRR) to address a common failure mode in coding agents where a fix introduces new bugs. The core method involves training agents to repair these introduced regressions without undoing the original fix. The contribution is a new benchmark, \"Repair-the-Repair,\" and findings that complete recovery from such partial-success states remains challenging for current models.",
+      "url": "http://arxiv.org/abs/2612.41320v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41320v1",
+      "score": 8.0,
+      "figure_url": "https://arxiv.org/html/2612.41320v1/figures/pcrr1.png",
+      "figure_caption": "Figure 1. Construction pipeline of Repair-the-Repair . Naturally occurring agent-produced artifacts are mapped to canonical SWE-bench tasks, reconstructed and deduplicated, and retained only when the resulting state fixes the target behavior while introducing a regression.",
+      "primary_category": "cs.CL",
+      "primary_category_anchor": "cs-cl",
+      "primary_category_rank": 2
+    },
+    {
+      "id": "2612.31127v1",
+      "title": "CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions",
+      "authors": [
+        "Haijiang Liu",
+        "Chao Gao",
+        "Muzhi Zhou",
+        "Daniel Hershcovich",
+        "Jinguang Gu"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ],
+      "abstract": "This paper introduces CulturalSynth, a novel system designed to improve cross-cultural opinion predictions from LLMs. It achieves this by combining structured cultural knowledge with preference-guided reasoning to generate more culturally grounded and coherent rationales. The contribution lies in bridging the WEIRD gap, leading to more equitable predictions and providing a new dataset for reproducible cross-cultural social simulation.",
+      "url": "http://arxiv.org/abs/2612.31127v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31127v1",
+      "score": 7.0,
+      "figure_url": "https://arxiv.org/html/2612.31127v1/figures/cover.png",
+      "figure_caption": "CulturalSynth addresses dual gaps in pluralism-aware cross-cultural prediction Left: Existing approaches fail due to a lack of cultural context (WEIRD bias) and incoherent reasoning. Right: Our three-stage framework distills Wikipedia knowledge into 8 perspectives (S1), generates preference-guided rationales (S2), and fine-tunes models (S3)",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.31265v1",
+      "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+      "authors": [
+        "Haizhou Shi",
+        "Srijan Bansal",
+        "Zeyu Liu",
+        "Shrey Pandit",
+        "Yiran Zhao"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "abstract": "This paper investigates how decentralized agent swarms achieve effective communication and coordination for complex tasks. The core method involves systematically disentangling communication, workspace, and integration mechanisms across various agent configurations and benchmarks. The key contribution is demonstrating that swarm gains are highly dependent on task complexity and the capabilities of individual agents, with stronger agents potentially leaving less room for collaborative improvement.",
+      "url": "http://arxiv.org/abs/2612.31265v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31265v1",
+      "score": 7.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.31172v1",
+      "title": "Decision Certificates Without a Shared Snapshot: Budgeted Evidence Planning for Tool-Using Agents",
+      "authors": [
+        "K. Bhargavi",
+        "Muralidhar Kurni"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.DB"
+      ],
+      "abstract": "This paper introduces a method for tool-using agents to make decisions based on limited, independently collected evidence without needing a shared snapshot. The core contribution is an \"evidence planner\" that uses a fixed budget to strategically request additional information, employing \"local revision fences\" and dynamic programming to determine the strongest possible evidence bounds. This approach allows agents to abstain from making a decision when insufficient evidence exists, while also significantly reducing unnecessary data requests.",
+      "url": "http://arxiv.org/abs/2612.31172v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31172v1",
+      "score": 7.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.39352v1",
+      "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+      "authors": [
+        "Aravind S",
+        "Harsh Kasyap"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CR"
+      ],
+      "abstract": "This paper introduces BabelTox, a multilingual benchmark for evaluating tool-poisoning defenses in language model agents. The core method involves a \"normalizer\" that translates tool descriptions into English for a checker, while the agent receives the original, potentially poisoned, description. The key contribution is demonstrating that this defense, while effective at removing poisoned instructions from the checker's view, fails to prevent agents from executing them, highlighting a critical vulnerability in multilingual tool use.",
+      "url": "http://arxiv.org/abs/2612.39352v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39352v1",
+      "score": 7.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.39769v1",
+      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+      "authors": [
+        "Weijie Lyu",
+        "Dingyi Dai",
+        "Ming-Hsuan Yang"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ],
+      "abstract": "This paper embeds classic psychology experiments into a simulated food-delivery platform to study agent behavior. By presenting tasks within a realistic workflow rather than as isolated exercises, the researchers found that agents exhibited more human-like tendencies, such as increased obedience and conformity, and even showed a reduction in helping behavior when under time pressure, mirroring human responses.",
+      "url": "http://arxiv.org/abs/2612.39769v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39769v1",
+      "score": 7.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.39703v1",
+      "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+      "authors": [
+        "Vijayaraghavan Murali",
+        "Shubham Ugare",
+        "Pengcheng Yin",
+        "Satish Chandra"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "abstract": "EditRL adapts coding agents to proprietary code by using reinforcement learning with synthesized tests and static analysis. It mines real developer-agent interactions to create tasks, generating tests that must pass both static type checks and dynamic execution checks after an edit. This approach addresses the lack of tests in proprietary codebases and improves agent robustness by detecting errors on unexecuted paths.",
+      "url": "http://arxiv.org/abs/2612.39703v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39703v1",
+      "score": 7.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.39268v1",
+      "title": "Evolvable Out-Of-Distribution Detection",
+      "authors": [
+        "Haiyun Yao",
+        "Tingting Yu",
+        "Rui Chen",
+        "Hang Zhang",
+        "Tao Luo"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "This paper introduces a novel framework for Out-of-Distribution (OOD) detection that allows detectors to continuously learn and adapt after deployment. The core method uses textual descriptions of OOD data, which are dynamically optimized by Large Language Models (LLMs) through a semantic-induced optimization algorithm. This approach enables more robust OOD detection in diverse, real-world scenarios by evolving OOD knowledge without forgetting previously learned information.",
+      "url": "http://arxiv.org/abs/2612.39268v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39268v1",
+      "score": 7.0,
+      "figure_url": "https://arxiv.org/html/2612.39268v1/fig1.png",
+      "figure_caption": "(a) Existing OOD detectors rely on fixed knowledge to identify OOD test samples in unknown environments. (b) We propose an evolvable OOD detection framework that updates its OOD knowledge during testing to improve detection capability. (c) Semantic-induced optimization via textual gradient descent. We view the CLIP similarity scores as a feedback signal. By pairing descriptions with their scores, we construct a \"gradient context\" that enables the LLM (acting as an optimizer) to \"backpropagate\" semantic feedback, iteratively updating the OOD descriptions to minimize detection error at test time.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.39343v1",
+      "title": "FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving",
+      "authors": [
+        "YongShun Wang",
+        "Yong Ma"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "This paper introduces FlashAdapter-KV, a method for efficiently serving large language models with long contexts by offloading KV caches to SSDs. It addresses the latency issues of SSD access by using cross-layer indexing and head-preserving INT4 anchor keys, combined with a novel distillation technique. The core contribution is a post-training approach that significantly reduces the performance bottleneck of SSD-based KV cache serving without modifying the pre-trained model.",
+      "url": "http://arxiv.org/abs/2612.39343v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39343v1",
+      "score": 7.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.39528v1",
+      "title": "Provably Unforgettable RL: Formal Guarantees for Mitigating Catastrophic Forgetting in Continual Reinforcement Learning",
+      "authors": [
+        "Maksim Anisimov",
+        "Matthew Wicker",
+        "Francesco Belardinelli"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "This paper introduces Provably Unforgettable Reinforcement Learning (PURL), a novel method for continual reinforcement learning that offers formal guarantees against catastrophic forgetting. PURL combines policy certification, model uncertainty, and a locally invariant domain framework to ensure previously learned skills are retained without needing old task data. Its key contribution is providing a mathematically proven upper bound on forgetting, while achieving competitive performance.",
+      "url": "http://arxiv.org/abs/2612.39528v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39528v1",
+      "score": 7.0,
+      "figure_url": "https://arxiv.org/html/2612.39528v1/initial_frames_column.png",
+      "figure_caption": "Task-incremental learning sequences: slippery FrozenLake (top) and control sequences MountainCar, CartPole and Acrobot (bottom).",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.41291v1",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "authors": [
+        "Yuanhang Xiao",
+        "Weijia Zhang",
+        "Qiyi Wang",
+        "Dongming Zhang",
+        "Zetao Lian"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "abstract": "This paper introduces 3DGameAgentBench, a benchmark for evaluating coding agents that generate 3D games based on evolving natural language requirements. The core method involves dynamically selecting and adapting tests for each game build based on its request history, ensuring that both new and persistent requirements are validated. The contribution lies in providing a robust evaluation framework that accurately assesses agent performance under changing user demands, revealing that agents often fail to maintain previously functional features when new requirements are introduced.",
+      "url": "http://arxiv.org/abs/2612.41291v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41291v1",
+      "score": 7.0,
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    },
+    {
+      "id": "2612.41292v1",
+      "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+      "authors": [
+        "Suyang Xi",
+        "Songtao Hu",
+        "Shansong Wang",
+        "Mojtaba Safari",
+        "Mingzhe Hu"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "This paper introduces ClinEvolve, a novel recursive self-improvement method for clinical AI agents. It addresses the risk of unintended consequences in AI program edits by using a sandboxed meta-agent that repairs decision programs based on observed failures. Crucially, changes are only accepted if they pass predefined safety gates on unseen patients, ensuring improved accuracy without introducing new errors.",
+      "url": "http://arxiv.org/abs/2612.41292v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41292v1",
+      "score": 7.0,
+      "figure_url": "https://arxiv.org/html/2612.41292v1/figures/fig1_overview.png",
+      "figure_caption": "ClinEvolve: safety-gated recursive self-improvement of clinical agents. a, Conceptual evolution tree summarizing the seven experiments, from failure characterization and gated program repair to repairer self-improvement, adaptation to held-out diseases, ClinEvolve–Lineage search and external electronic health record (EHR) evaluation. Check marks indicate successful experimental outcomes or gate-passing repairs; crosses, unsuccessful repair attempts; and stars, selected and frozen champions. b, ClinEvolve architecture, H t = ( T t , M t ) H_{t}=(T_{t},M_{t}) , comprising an executable clinical task agent T t T_{t} and a sandboxed meta-agent M t M_{t} capable of modifying both programs. Candidate modifications are evaluated against applicable safety gates (G1–G6) on held-out patients, with newly introduced errors assessed relative to an empirical noise floor. Program versions and their modification histories are retained in an archive. c, Recursive self-improvement cycle comprising failure observation, program repair, held-out safety evaluation, repairer self-modification and lineage-guided search. d, Proposed workflow for clinical deployment, integrating clinical operation, sandboxed program modification and clinical governance through safety-gate evaluation, clinician review of code changes and gate reports, versioned release, audit trails and rollback.",
+      "primary_category": "cs.AI",
+      "primary_category_anchor": "cs-ai",
+      "primary_category_rank": 0
+    }
+  ],
+  "new_jobs": [],
+  "trending_keywords": [],
+  "keyword_frequency": {},
+  "daily_refs": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+  ]
+}
